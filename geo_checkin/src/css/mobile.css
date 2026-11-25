@@ -9,3 +9,20 @@
   color: #888;
   margin: 0.5em 0;
 }
+
+/* 上書きボタン(v2)。モバイルには51-modern-default.cssを読み込まないため、ここで最低限の見た目を付ける。 */
+.geoc-overwrite-button {
+  display: block;
+  width: 100%;
+  margin: 0.5em 0;
+  padding: 0.8em;
+  font-size: 1em;
+  color: #fff;
+  background: #3498db;
+  border: none;
+  border-radius: 6px;
+}
+
+.geoc-overwrite-button:disabled {
+  opacity: 0.6;
+}

@@ -9,3 +9,8 @@
   color: #888;
   margin: 0.5em 0;
 }
+
+/* 上書きボタン(v2)。ボタン自体の見た目は51-modern-default.cssのkintoneplugin-button-normal。 */
+.geoc-overwrite-button {
+  margin: 0.5em 0;
+}

@@ -37,6 +37,63 @@
             </label>
           </td>
         </tr>
+        <tr>
+          <th>編集時の扱い</th>
+          <td>
+            <label>
+              <input type="checkbox" id="js-keep-on-edit">
+              編集画面で保存するときは、位置情報を上書きしない
+            </label>
+            <p class="geoc-note">
+              追加時に記録した位置情報をそのまま残します。位置情報が未登録(追加時に取得できなかった等)の
+              レコードを編集して保存したときだけ、その場の位置情報を記録します。
+            </p>
+          </td>
+        </tr>
+        <tr>
+          <th>上書きボタン</th>
+          <td>
+            <label>
+              <input type="checkbox" id="js-show-overwrite-button">
+              レコード詳細画面に「現在地で位置情報を上書き」ボタンを表示する
+            </label>
+            <p class="geoc-note">
+              ボタンを押すと、その場で位置情報を取得してレコードの緯度・経度を更新します
+              (ボタンを押した利用者のレコード編集権限で更新します)。
+            </p>
+
+            <div id="js-button-condition" class="geoc-condition">
+              <p class="geoc-condition-heading">ボタンを表示する条件</p>
+              <label class="geoc-radio">
+                <input type="radio" name="geoc-condition-type" value="always">
+                常に表示する
+              </label>
+              <label class="geoc-radio">
+                <input type="radio" name="geoc-condition-type" value="field">
+                フィールドの値で指定する
+              </label>
+              <div id="js-condition-field-area" class="geoc-condition-detail">
+                <select class="kintoneplugin-select" id="js-condition-field"></select>
+                <span>が</span>
+                <span id="js-condition-value-wrap"></span>
+                <span>のとき表示</span>
+                <p class="geoc-note">
+                  チェックボックス・複数選択は、指定した値が選ばれているときに表示します。
+                </p>
+              </div>
+              <label class="geoc-radio">
+                <input type="radio" name="geoc-condition-type" value="status">
+                ステータス(プロセス管理)で指定する
+              </label>
+              <div id="js-condition-status-area" class="geoc-condition-detail">
+                <div id="js-condition-statuses"></div>
+                <p id="js-no-status-warning" class="geoc-warning" style="display: none;">
+                  このアプリではプロセス管理が有効になっていないため、ステータスを選択できません。
+                </p>
+              </div>
+            </div>
+          </td>
+        </tr>
       </tbody>
     </table>
 

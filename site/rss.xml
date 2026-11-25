@@ -5,20 +5,20 @@
     <link>https://govapps-plugin.pons-llc.com/</link>
     <description>安全性を確認できる無料kintoneプラグイン集の新着プラグイン・記事・解決策ページ情報</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 21 Oct 2026 07:55:04 GMT</lastBuildDate>
-    <item>
-      <title>kintoneで決裁・承認プロセスを管理する方法｜決裁履歴記録の無料プラグイン</title>
-      <link>https://govapps-plugin.pons-llc.com/solutions/approval/</link>
-      <guid isPermaLink="true">https://govapps-plugin.pons-llc.com/solutions/approval/</guid>
-      <description>kintoneのプロセス管理で決裁履歴を記録したい、承認の進捗を見える化したい方向けに、無料プラグインで実現する方法を解説します。</description>
-      <pubDate>Wed, 21 Oct 2026 07:55:04 GMT</pubDate>
-    </item>
+    <lastBuildDate>Wed, 21 Oct 2026 07:54:41 GMT</lastBuildDate>
     <item>
       <title>kintoneのアプリ設定の変更履歴を残す方法 ― 変更を承認制にしてガバナンス・監査に対応（無料）</title>
       <link>https://govapps-plugin.pons-llc.com/articles/app-settings-change-history/</link>
       <guid isPermaLink="true">https://govapps-plugin.pons-llc.com/articles/app-settings-change-history/</guid>
       <description>kintoneのアプリ設定(フィールドや一覧)を「誰が・いつ・何を・なぜ変えたか」を変更履歴として残し、設定変更を承認制にする方法を、無料プラグインで実際に依頼・承認・自動反映した結果つきで解説します。アプリ設定のガバナンス、監査・内部統制への対応に。</description>
       <pubDate>Wed, 21 Oct 2026 07:54:41 GMT</pubDate>
+    </item>
+    <item>
+      <title>kintoneで決裁・承認プロセスを管理する方法｜決裁履歴記録の無料プラグイン</title>
+      <link>https://govapps-plugin.pons-llc.com/solutions/approval/</link>
+      <guid isPermaLink="true">https://govapps-plugin.pons-llc.com/solutions/approval/</guid>
+      <description>kintoneのプロセス管理で決裁履歴を記録したい、承認の進捗を見える化したい方向けに、無料プラグインで実現する方法を解説します。</description>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>アプリ設定変更依頼プラグイン</title>
@@ -273,10 +273,45 @@
       <pubDate>Thu, 13 Aug 2026 23:54:24 GMT</pubDate>
     </item>
     <item>
-      <title>kintoneのサブテーブルを金額順に並び替える方法（無料）</title>
-      <link>https://govapps-plugin.pons-llc.com/articles/subtable-sort/</link>
-      <guid isPermaLink="true">https://govapps-plugin.pons-llc.com/articles/subtable-sort/</guid>
-      <description>kintoneのサブテーブルの行を保存するたびに自動で金額順・日付順に並び替えたい方向けに、無料プラグインで実現する方法を、実際の並び替え結果つきで解説します。</description>
+      <title>kintoneで決裁履歴を自動で記録する方法（無料）</title>
+      <link>https://govapps-plugin.pons-llc.com/articles/approval-history/</link>
+      <guid isPermaLink="true">https://govapps-plugin.pons-llc.com/articles/approval-history/</guid>
+      <description>kintoneのプロセス管理で、誰がいつ承認したかの履歴を自動で記録したい方向けに、無料プラグインで実現する方法を、実際の承認操作と記録結果つきで解説します。</description>
+      <pubDate>Thu, 13 Aug 2026 23:50:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>kintoneでルックアップ先の情報を自動更新する方法（無料）</title>
+      <link>https://govapps-plugin.pons-llc.com/articles/auto-lookup/</link>
+      <guid isPermaLink="true">https://govapps-plugin.pons-llc.com/articles/auto-lookup/</guid>
+      <description>kintoneでルックアップ先のマスタ情報が変わったとき、既存レコード側の値も自動で最新化したい方向けに、無料プラグインで実現する方法を、実際の自動反映結果つきで解説します。</description>
+      <pubDate>Thu, 13 Aug 2026 23:50:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>kintoneのレコードを一括更新する方法｜条件に一致するレコードをまとめて変更（無料）</title>
+      <link>https://govapps-plugin.pons-llc.com/articles/bulk-field-update/</link>
+      <guid isPermaLink="true">https://govapps-plugin.pons-llc.com/articles/bulk-field-update/</guid>
+      <description>kintoneで、一覧の絞り込み条件に一致する複数レコードのステータス等をまとめて変更したい場合の実現方法を、無料プラグインの実際の設定画面・作成結果つきで解説します。</description>
+      <pubDate>Thu, 13 Aug 2026 23:50:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>kintoneで法人番号から会社情報を自動入力する方法｜gBizINFO連携（無料）</title>
+      <link>https://govapps-plugin.pons-llc.com/articles/corporate-number-lookup/</link>
+      <guid isPermaLink="true">https://govapps-plugin.pons-llc.com/articles/corporate-number-lookup/</guid>
+      <description>kintoneで法人番号や法人名から、正式名称・代表者名などの会社情報を自動入力したい方向けに、経済産業省gBizINFOと連携する無料プラグインで実現する方法を、実際のAPIリクエスト結果つきで解説します。</description>
+      <pubDate>Thu, 13 Aug 2026 23:50:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>kintoneで年度が変わったら番号をリセットして自動採番する方法（無料）</title>
+      <link>https://govapps-plugin.pons-llc.com/articles/fiscal-year-numbering/</link>
+      <guid isPermaLink="true">https://govapps-plugin.pons-llc.com/articles/fiscal-year-numbering/</guid>
+      <description>kintoneで会計年度が変わったら連番を1にリセットしたい、和暦の文書番号を自動で振りたい方向けに、APIキー不要の無料プラグインで実現する方法を、実際に採番した結果つきで解説します。</description>
+      <pubDate>Thu, 13 Aug 2026 23:50:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>kintoneで条件によって入力項目を必須にする方法（無料）</title>
+      <link>https://govapps-plugin.pons-llc.com/articles/required-condition/</link>
+      <guid isPermaLink="true">https://govapps-plugin.pons-llc.com/articles/required-condition/</guid>
+      <description>kintoneで特定の選択肢を選んだときだけ別のフィールドを必須にしたい方向けに、無料プラグインで実現する方法を、実際のバリデーションエラー画面つきで解説します。</description>
       <pubDate>Thu, 13 Aug 2026 23:50:45 GMT</pubDate>
     </item>
     <item>
@@ -287,10 +322,17 @@
       <pubDate>Thu, 13 Aug 2026 23:50:45 GMT</pubDate>
     </item>
     <item>
-      <title>kintoneで年度が変わったら番号をリセットして自動採番する方法（無料）</title>
-      <link>https://govapps-plugin.pons-llc.com/articles/fiscal-year-numbering/</link>
-      <guid isPermaLink="true">https://govapps-plugin.pons-llc.com/articles/fiscal-year-numbering/</guid>
-      <description>kintoneで会計年度が変わったら連番を1にリセットしたい、和暦の文書番号を自動で振りたい方向けに、APIキー不要の無料プラグインで実現する方法を、実際に採番した結果つきで解説します。</description>
+      <title>kintoneのサブテーブルを金額順に並び替える方法（無料）</title>
+      <link>https://govapps-plugin.pons-llc.com/articles/subtable-sort/</link>
+      <guid isPermaLink="true">https://govapps-plugin.pons-llc.com/articles/subtable-sort/</guid>
+      <description>kintoneのサブテーブルの行を保存するたびに自動で金額順・日付順に並び替えたい方向けに、無料プラグインで実現する方法を、実際の並び替え結果つきで解説します。</description>
+      <pubDate>Thu, 13 Aug 2026 23:50:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>kintoneの入力フォームをタブ化する方法（無料）</title>
+      <link>https://govapps-plugin.pons-llc.com/articles/tab-layout/</link>
+      <guid isPermaLink="true">https://govapps-plugin.pons-llc.com/articles/tab-layout/</guid>
+      <description>kintoneの入力項目が多いフォームを、基本情報・契約詳細のようにタブで切り替えて見やすくしたい場合の実現方法を、無料プラグインの実際の設定画面・表示結果つきで解説します。</description>
       <pubDate>Thu, 13 Aug 2026 23:50:45 GMT</pubDate>
     </item>
     <item>
@@ -308,74 +350,11 @@
       <pubDate>Thu, 13 Aug 2026 23:50:45 GMT</pubDate>
     </item>
     <item>
-      <title>kintoneで決裁履歴を自動で記録する方法（無料）</title>
-      <link>https://govapps-plugin.pons-llc.com/articles/approval-history/</link>
-      <guid isPermaLink="true">https://govapps-plugin.pons-llc.com/articles/approval-history/</guid>
-      <description>kintoneのプロセス管理で、誰がいつ承認したかの履歴を自動で記録したい方向けに、無料プラグインで実現する方法を、実際の承認操作と記録結果つきで解説します。</description>
-      <pubDate>Thu, 13 Aug 2026 23:50:45 GMT</pubDate>
-    </item>
-    <item>
       <title>kintoneの日付を令和・和暦に変換する方法（無料）</title>
       <link>https://govapps-plugin.pons-llc.com/articles/wareki-date/</link>
       <guid isPermaLink="true">https://govapps-plugin.pons-llc.com/articles/wareki-date/</guid>
       <description>kintoneの日付フィールドの値を、令和などの和暦表記(西暦併記可)へ自動変換して別フィールドに入力したい場合の実現方法を、無料プラグインの実際の設定画面・変換結果つきで解説します。</description>
       <pubDate>Thu, 13 Aug 2026 23:50:45 GMT</pubDate>
-    </item>
-    <item>
-      <title>kintoneでルックアップ先の情報を自動更新する方法（無料）</title>
-      <link>https://govapps-plugin.pons-llc.com/articles/auto-lookup/</link>
-      <guid isPermaLink="true">https://govapps-plugin.pons-llc.com/articles/auto-lookup/</guid>
-      <description>kintoneでルックアップ先のマスタ情報が変わったとき、既存レコード側の値も自動で最新化したい方向けに、無料プラグインで実現する方法を、実際の自動反映結果つきで解説します。</description>
-      <pubDate>Thu, 13 Aug 2026 23:50:45 GMT</pubDate>
-    </item>
-    <item>
-      <title>kintoneで法人番号から会社情報を自動入力する方法｜gBizINFO連携（無料）</title>
-      <link>https://govapps-plugin.pons-llc.com/articles/corporate-number-lookup/</link>
-      <guid isPermaLink="true">https://govapps-plugin.pons-llc.com/articles/corporate-number-lookup/</guid>
-      <description>kintoneで法人番号や法人名から、正式名称・代表者名などの会社情報を自動入力したい方向けに、経済産業省gBizINFOと連携する無料プラグインで実現する方法を、実際のAPIリクエスト結果つきで解説します。</description>
-      <pubDate>Thu, 13 Aug 2026 23:50:45 GMT</pubDate>
-    </item>
-    <item>
-      <title>kintoneで条件によって入力項目を必須にする方法（無料）</title>
-      <link>https://govapps-plugin.pons-llc.com/articles/required-condition/</link>
-      <guid isPermaLink="true">https://govapps-plugin.pons-llc.com/articles/required-condition/</guid>
-      <description>kintoneで特定の選択肢を選んだときだけ別のフィールドを必須にしたい方向けに、無料プラグインで実現する方法を、実際のバリデーションエラー画面つきで解説します。</description>
-      <pubDate>Thu, 13 Aug 2026 23:50:45 GMT</pubDate>
-    </item>
-    <item>
-      <title>kintoneの入力フォームをタブ化する方法（無料）</title>
-      <link>https://govapps-plugin.pons-llc.com/articles/tab-layout/</link>
-      <guid isPermaLink="true">https://govapps-plugin.pons-llc.com/articles/tab-layout/</guid>
-      <description>kintoneの入力項目が多いフォームを、基本情報・契約詳細のようにタブで切り替えて見やすくしたい場合の実現方法を、無料プラグインの実際の設定画面・表示結果つきで解説します。</description>
-      <pubDate>Thu, 13 Aug 2026 23:50:45 GMT</pubDate>
-    </item>
-    <item>
-      <title>kintoneのレコードを一括更新する方法｜条件に一致するレコードをまとめて変更（無料）</title>
-      <link>https://govapps-plugin.pons-llc.com/articles/bulk-field-update/</link>
-      <guid isPermaLink="true">https://govapps-plugin.pons-llc.com/articles/bulk-field-update/</guid>
-      <description>kintoneで、一覧の絞り込み条件に一致する複数レコードのステータス等をまとめて変更したい場合の実現方法を、無料プラグインの実際の設定画面・作成結果つきで解説します。</description>
-      <pubDate>Thu, 13 Aug 2026 23:50:45 GMT</pubDate>
-    </item>
-    <item>
-      <title>kintoneにBox・Google Driveを埋め込む方法｜無料プラグインでファイルをその場に表示</title>
-      <link>https://govapps-plugin.pons-llc.com/solutions/box-google-drive/</link>
-      <guid isPermaLink="true">https://govapps-plugin.pons-llc.com/solutions/box-google-drive/</guid>
-      <description>kintoneのレコード画面に、Google DriveやBoxのフォルダ・ファイルを埋め込んで表示したい方向けに、無料プラグインで実現する方法を解説します。</description>
-      <pubDate>Thu, 13 Aug 2026 23:46:54 GMT</pubDate>
-    </item>
-    <item>
-      <title>kintoneの文字列を分割・抽出する方法｜無料プラグインで文字列処理を自動化</title>
-      <link>https://govapps-plugin.pons-llc.com/solutions/text-processing/</link>
-      <guid isPermaLink="true">https://govapps-plugin.pons-llc.com/solutions/text-processing/</guid>
-      <description>kintoneで住所のような1つの文字列フィールドを区切り文字で分割したい、部分文字列や数字だけを抽出したい方向けに、無料プラグインで実現する方法を解説します。</description>
-      <pubDate>Thu, 13 Aug 2026 23:46:54 GMT</pubDate>
-    </item>
-    <item>
-      <title>kintoneの日付を和暦表示する方法｜無料プラグインで西暦・令和を自動変換</title>
-      <link>https://govapps-plugin.pons-llc.com/solutions/japanese-calendar/</link>
-      <guid isPermaLink="true">https://govapps-plugin.pons-llc.com/solutions/japanese-calendar/</guid>
-      <description>kintoneの日付フィールドの値を、令和などの和暦表記(西暦併記可)へ自動変換したい方向けに、無料プラグインで実現する方法を解説します。</description>
-      <pubDate>Thu, 13 Aug 2026 23:46:54 GMT</pubDate>
     </item>
     <item>
       <title>kintoneで自動採番する方法｜無料プラグインで連番・年度リセット</title>
@@ -392,10 +371,17 @@
       <pubDate>Thu, 13 Aug 2026 23:46:54 GMT</pubDate>
     </item>
     <item>
-      <title>kintoneのフォームをタブ表示にする方法｜無料プラグインで入力画面を整理</title>
-      <link>https://govapps-plugin.pons-llc.com/solutions/tab-layout/</link>
-      <guid isPermaLink="true">https://govapps-plugin.pons-llc.com/solutions/tab-layout/</guid>
-      <description>kintoneの入力項目が多いフォームを、基本情報・契約詳細のようにタブで切り替えて見やすくしたい方向けに、無料プラグインで実現する方法を解説します。</description>
+      <title>kintoneにBox・Google Driveを埋め込む方法｜無料プラグインでファイルをその場に表示</title>
+      <link>https://govapps-plugin.pons-llc.com/solutions/box-google-drive/</link>
+      <guid isPermaLink="true">https://govapps-plugin.pons-llc.com/solutions/box-google-drive/</guid>
+      <description>kintoneのレコード画面に、Google DriveやBoxのフォルダ・ファイルを埋め込んで表示したい方向けに、無料プラグインで実現する方法を解説します。</description>
+      <pubDate>Thu, 13 Aug 2026 23:46:54 GMT</pubDate>
+    </item>
+    <item>
+      <title>kintoneの日付を和暦表示する方法｜無料プラグインで西暦・令和を自動変換</title>
+      <link>https://govapps-plugin.pons-llc.com/solutions/japanese-calendar/</link>
+      <guid isPermaLink="true">https://govapps-plugin.pons-llc.com/solutions/japanese-calendar/</guid>
+      <description>kintoneの日付フィールドの値を、令和などの和暦表記(西暦併記可)へ自動変換したい方向けに、無料プラグインで実現する方法を解説します。</description>
       <pubDate>Thu, 13 Aug 2026 23:46:54 GMT</pubDate>
     </item>
     <item>
@@ -403,6 +389,20 @@
       <link>https://govapps-plugin.pons-llc.com/solutions/subtable/</link>
       <guid isPermaLink="true">https://govapps-plugin.pons-llc.com/solutions/subtable/</guid>
       <description>kintoneのサブテーブルの行を並び替えたい、サブテーブル内の値を検索して自動入力したい方向けに、無料プラグインで実現する方法を解説します。</description>
+      <pubDate>Thu, 13 Aug 2026 23:46:54 GMT</pubDate>
+    </item>
+    <item>
+      <title>kintoneのフォームをタブ表示にする方法｜無料プラグインで入力画面を整理</title>
+      <link>https://govapps-plugin.pons-llc.com/solutions/tab-layout/</link>
+      <guid isPermaLink="true">https://govapps-plugin.pons-llc.com/solutions/tab-layout/</guid>
+      <description>kintoneの入力項目が多いフォームを、基本情報・契約詳細のようにタブで切り替えて見やすくしたい方向けに、無料プラグインで実現する方法を解説します。</description>
+      <pubDate>Thu, 13 Aug 2026 23:46:54 GMT</pubDate>
+    </item>
+    <item>
+      <title>kintoneの文字列を分割・抽出する方法｜無料プラグインで文字列処理を自動化</title>
+      <link>https://govapps-plugin.pons-llc.com/solutions/text-processing/</link>
+      <guid isPermaLink="true">https://govapps-plugin.pons-llc.com/solutions/text-processing/</guid>
+      <description>kintoneで住所のような1つの文字列フィールドを区切り文字で分割したい、部分文字列や数字だけを抽出したい方向けに、無料プラグインで実現する方法を解説します。</description>
       <pubDate>Thu, 13 Aug 2026 23:46:54 GMT</pubDate>
     </item>
     <item>

@@ -43,3 +43,21 @@ describe('GeoErrorMessage.buildMessage', () => {
     );
   });
 });
+
+describe('GeoErrorMessage.buildMessage(末尾文言の差し替え)', () => {
+  test('suffixを指定すると既定の「空のまま記録されます」の代わりに使う', () => {
+    const message = GeoErrorMessage.buildMessage(
+      { code: 3 },
+      { suffix: '位置情報は更新されませんでした。' },
+    );
+    expect(message).toContain('タイムアウト');
+    expect(message).toContain('位置情報は更新されませんでした。');
+    expect(message).not.toContain('空のまま記録されます');
+  });
+
+  test('suffix未指定なら従来どおり', () => {
+    expect(GeoErrorMessage.buildMessage({ code: 2 })).toContain(
+      '位置情報は空のまま記録されます。',
+    );
+  });
+});

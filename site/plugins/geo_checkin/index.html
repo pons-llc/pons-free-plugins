@@ -12,6 +12,7 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://govapps-plugin.pons-llc.com/plugins/geo_checkin/">
 <title>位置情報強制登録プラグイン｜無料のkintoneプラグイン | GovAppsプラグイン</title>
 <meta name="description" content="レコード保存時に端末の位置情報(緯度・経度)を自動取得し、数値フィールドへ書き込むkintone無料プラグイン。出退勤や現場作業の証跡取得に。緯度・経度フィールドは常に非表示になり、地図表示にも対応。">
 <link rel="stylesheet" href="../../css/51-modern-default.css">
@@ -55,7 +56,7 @@
     <span class="badge badge-tag">#位置情報取得</span>
     <span class="badge badge-tag">#出退勤</span>
   </div>
-  <a class="download-button" href="download" data-dl-plugin="geo_checkin">ダウンロード(v1)</a>
+  <a class="download-button" href="download" data-dl-plugin="geo_checkin">ダウンロード(v2)</a>
   <p class="author-bio">
     執筆者: <a href="/about#author">羽鳥達郎</a>(<a href="https://www.pons-llc.com" target="_blank" rel="noopener">合同会社Pons</a>) ／
     kintoneアプリデザインスペシャリスト・基本情報技術者・cybozuオフィシャルパートナー
@@ -101,9 +102,12 @@
     <li>アプリのフォーム編集で、緯度・経度を保存する数値フィールドを2つ用意する(既存の数値フィールドを流用してもよい)。</li>
     <li>プラグインをアプリに追加し、設定画面を開く。</li>
     <li>「緯度を保存するフィールド」「経度を保存するフィールド」を選び、必要であれば「地図を表示する」にチェックを入れて保存する。</li>
+    <li>必要に応じて、「編集時の扱い」(編集画面で保存するときは位置情報を上書きしない)と「上書きボタン」(レコード詳細画面に「現在地で位置情報を上書き」ボタンを表示する。表示条件は「常に」「フィールドの値」「ステータス」から選べます)を設定する(v2)。</li>
     <li>保存後、アプリを更新する(kintoneのアプリ設定は保存しただけでは反映されず、更新〈デプロイ〉して初めてレコード画面に反映されます)。</li>
   </ol>
   <p class="download-note">緯度・経度フィールドは追加・編集・詳細画面で常に非表示になり、編集画面・レコード一覧のインライン編集では編集もできなくなります。これはJavaScript APIによる画面表示上の制限であり、REST API経由の更新やアクセス権による制御ではないため、位置情報を証跡として運用する場合はアプリの「レコードの変更履歴(リビジョン)」を有効にすることをおすすめします。位置情報の取得に失敗した場合でも、レコードの登録・更新自体はブロックされず、その旨がアラートで通知されます。</p>
+  <p class="download-note"><strong>v2の新機能:</strong> 「編集画面で保存するときは位置情報を上書きしない」を有効にすると、追加時に記録した位置情報を編集で上書きしなくなります(位置情報が未登録のレコードだけは、編集の保存時に記録します)。また「上書きボタン」を有効にすると、レコード詳細画面にボタンが表示され、押した時点の現在地で位置情報を更新できます。ボタンは、1つのフィールドの値(例: 「区分」が「訪問」のとき)またはプロセス管理のステータス(例: 「訪問中」のとき)を条件に表示を絞り込めます。ボタンでの更新は、押した利用者自身のレコード編集権限で行われます。</p>
+  <p class="download-note"><strong>v1をお使いの場合:</strong> プラグインを更新しても、設定を保存し直すまではv1と同じ動作(編集時も上書き・ボタンなし)のままです。</p>
 </section>
 
 <section class="plugin-section">
@@ -116,7 +120,7 @@
     <div class="accordion-panel" id="security-summary" hidden>
       <p>kintoneセキュアコーディングガイドラインに沿って実装時にチェックしています。特に重要な点は次のとおりです。</p>
       <ul class="review-checklist">
-        <li>位置情報の取得はブラウザ標準のGeolocation APIのみで行い、kintoneへのREST通信は一切発生しません。地図表示もAPIキー不要の公開埋め込みURLをiframeに設定するだけで、外部への<code>fetch</code>/<code>XMLHttpRequest</code>通信は一切行いません。外部ライブラリも使用していません。</li>
+        <li>位置情報の取得はブラウザ標準のGeolocation APIのみで行います。kintoneのREST APIは、上書きボタン(v2)でのレコード更新と、設定画面でのステータス一覧の取得にだけ、kintone公式の<code>kintone.api()</code>経由で使います(ボタンでの更新は押した利用者自身の権限で行われ、権限を超えた書き込みはできません)。地図表示もAPIキー不要の公開埋め込みURLをiframeに設定するだけで、外部への<code>fetch</code>/<code>XMLHttpRequest</code>通信は一切行いません。外部ライブラリも使用していません。</li>
         <li>地図の埋め込みURLは、緯度・経度フィールドの値をそのまま連結せず、数値として解釈できて有効範囲内(緯度-90〜90・経度-180〜180)であることを確認したうえで組み立てており、任意の文字列がURLに混入する余地をコード上排除しています。</li>
         <li>設定画面のフィールド一覧・エラーメッセージの描画は<code>innerHTML</code>ではなく<code>textContent</code>のみを使用しており、DOMへ構造として解釈されません。</li>
         <li>位置情報の取得が一時的に失敗しても(電波状況等)、最大3回まで自動的に再試行してから諦めます。それでも取得に失敗した場合はレコードの登録・更新自体を継続する設計です(証跡が取れない場合でも業務を止めないための仕様上の判断)。取得失敗はアラートで必ず利用者に通知したうえで、緯度・経度フィールドは空のまま保存されます。</li>
@@ -131,14 +135,14 @@
 <section class="plugin-section">
   <h2>設定画面イメージ</h2>
   <div class="screenshot-frame">
-    <img src="screenshots/config-screen.png" alt="位置情報強制登録プラグインの設定画面。緯度を保存するフィールド・経度を保存するフィールド(いずれも数値フィールドのみ選択可)・地図を表示するかどうかのチェックボックスを設定する画面のスクリーンショット。" loading="lazy">
+    <img src="screenshots/config-screen.png" alt="位置情報強制登録プラグインの設定画面。緯度を保存するフィールド・経度を保存するフィールド(いずれも数値フィールドのみ選択可)・地図を表示するかどうか・編集時に位置情報を上書きしないかどうか・上書きボタンを表示するかどうかを設定する画面のスクリーンショット。" loading="lazy">
   </div>
 </section>
 
 <section class="plugin-section">
   <h2>API実行数について</h2>
   <p class="api-usage-note">
-    このプラグインは、位置情報の取得にブラウザ標準のGeolocation APIのみを使用しており、kintoneのAPIは実行しません。地図表示もGoogleマップの公開埋め込みURLをiframeで表示するだけで、追加のAPI呼び出しは発生しません。
+    このプラグインは、位置情報の取得にブラウザ標準のGeolocation APIのみを使用しており、レコードの保存時にkintoneのAPIは実行しません。上書きボタン(v2)を押したときだけ、レコード更新のREST APIを1回実行します。地図表示もGoogleマップの公開埋め込みURLをiframeで表示するだけで、追加のAPI呼び出しは発生しません。
   </p>
 </section>
 

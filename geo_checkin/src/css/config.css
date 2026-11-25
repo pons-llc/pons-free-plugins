@@ -34,3 +34,45 @@
   color: #b45f06;
   margin-bottom: 1em;
 }
+
+.geoc-note {
+  color: #666;
+  font-size: 0.9em;
+  margin: 0.3em 0 0;
+}
+
+.geoc-condition {
+  margin-top: 0.8em;
+  padding: 0.6em 0.8em;
+  background: #fafbfb;
+  border: 1px solid #e3e7e8;
+}
+
+.geoc-condition-heading {
+  font-weight: bold;
+  margin: 0 0 0.4em;
+}
+
+.geoc-radio {
+  display: block;
+  margin: 0.3em 0;
+}
+
+.geoc-condition-detail {
+  margin: 0.2em 0 0.6em 1.6em;
+}
+
+.geoc-condition-detail input[type='text'] {
+  padding: 0.4em;
+  min-width: 12em;
+}
+
+.geoc-status-option {
+  display: inline-block;
+  margin-right: 1em;
+}
+
+/* el.hiddenが、displayを指定したクラスに負けないようにする */
+[hidden] {
+  display: none !important;
+}

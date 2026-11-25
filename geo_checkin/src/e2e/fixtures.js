@@ -18,6 +18,12 @@ const TARGET_APP_FIELDS = {
     code: 'geoc_lng',
     label: '経度(テスト用)',
   },
+  // v2: 上書きボタンの表示条件(フィールドの値)の検証用
+  geoc_cond: {
+    type: 'SINGLE_LINE_TEXT',
+    code: 'geoc_cond',
+    label: '上書きボタン表示条件(テスト用)',
+  },
 };
 
 const ensureTargetAppFields = (env, appId) =>

@@ -1,13 +1,15 @@
 {
   "$schema": "https://raw.githubusercontent.com/kintone/js-sdk/%40kintone/plugin-manifest-validator%4010.2.0/packages/plugin-manifest-validator/manifest-schema.json",
   "manifest_version": 1,
-  "version": 1,
+  "version": 2,
   "type": "APP",
   "desktop": {
     "js": [
       "js/lib/config-store.js",
       "js/lib/geo-error-message.js",
       "js/lib/geo-retry.js",
+      "js/lib/location-policy.js",
+      "js/lib/button-condition.js",
       "js/lib/map-embed-url.js",
       "js/desktop.js"
     ],
@@ -18,6 +20,7 @@
     "html": "html/config.html",
     "js": [
       "js/lib/config-store.js",
+      "js/lib/button-condition.js",
       "js/lib/config-validation.js",
       "js/config.js"
     ],
@@ -37,6 +40,8 @@
       "js/lib/config-store.js",
       "js/lib/geo-error-message.js",
       "js/lib/geo-retry.js",
+      "js/lib/location-policy.js",
+      "js/lib/button-condition.js",
       "js/lib/map-embed-url.js",
       "js/mobile.js"
     ],
