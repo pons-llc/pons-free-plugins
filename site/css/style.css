@@ -394,11 +394,24 @@ a {
   border-color: #3498db;
 }
 
+.map-free-cta-img {
+  display: block;
+  flex: 1 1 220px;
+  max-width: 100%;
+  width: 220px;
+  height: auto;
+  aspect-ratio: 996 / 679;
+  object-fit: cover;
+  border: 1px solid #e3e7e8;
+  border-radius: 4px;
+  background: #fff;
+}
+
 .map-free-cta-text {
   display: flex;
   flex-direction: column;
   gap: 2px;
-  flex: 1 1 320px;
+  flex: 999 1 320px;
 }
 
 .map-free-cta-label {
@@ -876,6 +889,18 @@ section.plugin-section h3 {
   border-color: #cfe3c6;
   background: linear-gradient(135deg, #eef8ec, #fffbea);
   font-weight: bold;
+}
+
+/* 地図表示プラグイン無料版のカードは、リンク先のOGP画像を上に出す */
+.related-service-card.is-map-free img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 996 / 679;
+  object-fit: cover;
+  margin-bottom: 8px;
+  border-radius: 2px;
+  background: #fff;
 }
 
 .related-service-card:hover {
