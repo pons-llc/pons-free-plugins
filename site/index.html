@@ -16,7 +16,7 @@
 <title>GovAppsプラグイン | 無料・広告なし・OSSでセキュリティレビュー済みのkintoneプラグイン集</title>
 <meta name="description" content="無料・広告なし・オープンソースで中身とセキュリティレビュー結果を確認できるkintoneプラグイン集。自動採番・法人番号検索・サブテーブル操作・入力制御など、カテゴリ・タグ・キーワード、またはAI検索でプラグインを探せます。">
 <link rel="stylesheet" href="css/51-modern-default.css">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=20261203">
 <meta property="og:type" content="website">
 <meta property="og:title" content="GovAppsプラグイン | 無料・広告なし・OSSでセキュリティレビュー済みのkintoneプラグイン集">
 <meta property="og:description" content="無料・広告なし・オープンソースで中身とセキュリティレビュー結果を確認できるkintoneプラグイン集。広告は一切ありません。">
@@ -61,14 +61,14 @@
   </div>
 </div>
 
-<a class="map-free-cta" href="https://www.pons-llc.com/kintone-plugins/map-display/free/" target="_blank" rel="noopener">
+<a class="map-free-cta" href="plugins/map_display_free/">
   <img class="map-free-cta-img" src="image/map-free.webp" alt="kintoneの一覧画面に、国土地理院の地図とレコードのピンを表示した例" width="996" height="679" loading="lazy" decoding="async">
   <span class="map-free-cta-text">
     <span class="map-free-cta-label">NEW・無料</span>
     <strong>地図表示プラグイン 無料版</strong>
-    <span>kintoneのレコードを地図にピンで表示し、地図をクリックして緯度・経度を入力できます。Google MapsのAPIキーは不要、MITライセンスで、そのまま業務にも使えます。</span>
+    <span>kintoneのレコードを地図にピンで表示し、地図をクリックして緯度・経度を入力できます。Google MapsのAPIキーは不要、MITライセンスで、そのまま業務にも使えます。合同会社Ponsの製品サイトで配布しているプラグインで、有料版の案内が一部表示されます。</span>
   </span>
-  <span class="kintoneplugin-button-normal map-free-cta-btn">無料版を見る</span>
+  <span class="kintoneplugin-button-normal map-free-cta-btn">詳しく見る</span>
 </a>
 
 <div class="ranking-section">
@@ -653,6 +653,16 @@
   <div class="plugin-version">v1</div>
   <span class="plugin-card-cta">プラグイン詳細を見る →</span>
 </a>
+<a class="plugin-card" data-category="レイアウト・表示" data-tags="地図表示,位置情報取得,外部配布" data-search="地図表示プラグイン 無料版 一覧・詳細画面のレコードを地図にピンで表示し、追加・編集画面では地図をクリックして緯度・経度を入力できるプラグイン。背景は国土地理院の淡色地図で、Google MapsのAPIキーは不要。合同会社Ponsの製品サイトで配布(MITライセンス、有料版の案内が一部表示されます)。 地図表示 位置情報取得 外部配布 マップ 緯度 経度 地図 ピン" href="plugins/map_display_free/">
+  <div class="plugin-name">地図表示プラグイン 無料版</div>
+  <div class="plugin-desc">一覧・詳細画面のレコードを地図にピンで表示し、追加・編集画面では地図をクリックして緯度・経度を入力できるプラグイン。背景は国土地理院の淡色地図で、Google MapsのAPIキーは不要。合同会社Ponsの製品サイトで配布(MITライセンス、有料版の案内が一部表示されます)。</div>
+  <div>
+    <span class="badge badge-category">レイアウト・表示</span>
+    <span class="badge badge-tag">#地図表示</span><span class="badge badge-tag">#位置情報取得</span><span class="badge badge-external">外部サイトで配布・広告あり</span>
+  </div>
+  <div class="plugin-version">v1.0.0</div>
+  <span class="plugin-card-cta">プラグイン詳細を見る →</span>
+</a>
 </div>
 <p class="empty-state is-hidden">条件に一致するプラグインが見つかりませんでした。</p>
 
@@ -1086,6 +1096,13 @@
       description: 'アプリのフィールド設定・一覧の変更をレコードで依頼・承認し、プロセス管理で「完了」になったときにREST APIで対象アプリへ自動反映(アプリの更新まで)するプラグイン。フィールド名・コード・必須・重複禁止・初期値・選択肢・文字数/値の範囲・削除と、一覧の作成・修正・削除(一覧画面のURLから条件を変換)に対応。依頼レコードがアプリ設定の変更履歴になり、ガバナンス・監査対応に使えます。',
       tags: ['設定変更依頼', '承認フロー', 'ガバナンス'],
       text: 'アプリ設定変更依頼プラグイン 設定変更依頼 アプリ設定の変更履歴 変更管理 変更管理台帳 承認フロー 承認制 ガバナンス 監査 内部統制 情報セキュリティ 権限管理 アプリ管理者を限定 設定変更申請 ワークフロー。「この項目を必須にしてほしい」「選択肢を増やしてほしい」「こういう一覧がほしい」といったkintoneアプリの設定変更を、チャット・メール・口頭ではなく依頼アプリのレコードで依頼し、プロセス管理で承認されたとき(完了ステータスへ進むアクション)に、REST APIで対象アプリへ自動で反映し、アプリの更新(運用環境への反映・デプロイ)まで行う。誰が・いつ・何を・なぜ変えたか(依頼者・依頼理由・変更前と変更後・承認者・ステータスの履歴・反映結果・反映日時)が依頼レコードに残るため、kintone標準では残らないアプリ設定の変更履歴(変更ログ・監査証跡)として、監査や内部統制の説明、引き継ぎに使える。依頼画面では対象アプリをアプリ名で検索(またはアプリIDで指定)し、フィールドを「ラベル(フィールドコード)」で選び、そのフィールドで変更できる内容(フィールド名の変更、フィールドコードの変更、フィールド名の表示/非表示、必須項目、値の重複禁止、初期値、選択肢の変更(名前の変更・追加・削除・並べ替え。名前の変更は既存レコードの値・絞り込み条件も新しい名前になる)、文字数の制限、値の範囲、フィールドの削除)を選ぶ。テーブル(サブテーブル)内のフィールドにも対応。一覧の作成・修正・削除も依頼でき、一覧画面で絞り込み・並べ替えをしたURLを貼り付けて変換すると、フィールドコードの絞り込み条件と並び順になる。承認時には変更内容の確認ダイアログを表示し、承認者自身の権限で反映する(対象アプリのアプリ管理権限が無ければエラーにしてステータスを変えない)。対象アプリに未反映の設定変更がある場合は中止し、リビジョン指定で変更、アプリの更新に失敗したら変更を取り消す。プラグインの設定を保存すると、必要なフィールドとスペースを作成し、プロセス管理(未申請→承認待ち→完了の承認フロー)をONにする。APIトークン等の認証情報は保存しない。外部ライブラリ・kintone以外への通信は一切行わない。フィールド設定変更 選択肢追加 必須化 一覧追加 アプリ改修依頼 システム管理 情報システム部門 自治体 DX 規程 変更承認 設定ミス防止 作業漏れ防止'
+    },
+    {
+      key: 'map_display_free',
+      name: '地図表示プラグイン 無料版',
+      description: '一覧・詳細画面のレコードを地図にピンで表示し、追加・編集画面では地図をクリックして緯度・経度を入力できるプラグイン。背景は国土地理院の淡色地図で、Google MapsのAPIキーは不要。合同会社Ponsの製品サイトで配布(MITライセンス、有料版の案内が一部表示されます)。',
+      tags: ['地図表示', '位置情報取得', '外部配布'],
+      text: '地図表示プラグイン 無料版 kintoneに地図を無料で表示 マップ 地図 ピン 緯度 経度 位置情報 座標 GIS 国土地理院 地理院地図 淡色地図 Leaflet Google Maps APIキー不要 一覧画面の地図 表示中のページのレコードをピンで表示 ピンにマウスを重ねてフィールドの値を表示 ピンをクリックしてレコードを開く 詳細画面にレコードの位置を表示 追加・編集画面で地図をクリックして緯度経度を入力 現在地 スマートフォン kintoneモバイル ゲストスペース 施設管理 公園 避難所 マンホール 道路 通報 現場 台帳を地図で見る 数値と計算の精度 小数部の桁数 MITライセンス オープンソース 合同会社Ponsの製品サイトで配布 有料版の案内(広告)あり'
     }
   ];
 </script>

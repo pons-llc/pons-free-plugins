@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://govapps-plugin.pons-llc.com/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -361,6 +361,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://govapps-plugin.pons-llc.com/plugins/map_display_free/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://govapps-plugin.pons-llc.com/solutions/</loc>
     <lastmod>2026-08-14</lastmod>
     <changefreq>monthly</changefreq>
@@ -470,181 +476,181 @@
   </url>
   <url>
     <loc>https://govapps-plugin.pons-llc.com/articles/app-settings-change-history/</loc>
-    <lastmod>2026-10-21</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://govapps-plugin.pons-llc.com/articles/approval-history/</loc>
-    <lastmod>2026-08-13</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://govapps-plugin.pons-llc.com/articles/auto-lookup/</loc>
-    <lastmod>2026-08-13</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://govapps-plugin.pons-llc.com/articles/budget-management/</loc>
-    <lastmod>2026-08-14</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://govapps-plugin.pons-llc.com/articles/bulk-approval/</loc>
-    <lastmod>2026-08-14</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://govapps-plugin.pons-llc.com/articles/bulk-field-update/</loc>
-    <lastmod>2026-08-13</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://govapps-plugin.pons-llc.com/articles/bulk-record-creation/</loc>
-    <lastmod>2026-08-14</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://govapps-plugin.pons-llc.com/articles/calendar-view/</loc>
-    <lastmod>2026-08-14</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://govapps-plugin.pons-llc.com/articles/conditional-display/</loc>
-    <lastmod>2026-08-14</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://govapps-plugin.pons-llc.com/articles/confirm-modal/</loc>
-    <lastmod>2026-08-14</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://govapps-plugin.pons-llc.com/articles/corporate-number-lookup/</loc>
-    <lastmod>2026-08-13</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://govapps-plugin.pons-llc.com/articles/delete-backup/</loc>
-    <lastmod>2026-08-14</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://govapps-plugin.pons-llc.com/articles/field-encryption/</loc>
-    <lastmod>2026-08-14</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://govapps-plugin.pons-llc.com/articles/fiscal-year-numbering/</loc>
-    <lastmod>2026-08-13</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://govapps-plugin.pons-llc.com/articles/google-drive-embed/</loc>
-    <lastmod>2026-08-13</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://govapps-plugin.pons-llc.com/articles/kanban-board/</loc>
-    <lastmod>2026-08-14</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://govapps-plugin.pons-llc.com/articles/list-highlight/</loc>
-    <lastmod>2026-08-14</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://govapps-plugin.pons-llc.com/articles/meeting-room-booking/</loc>
-    <lastmod>2026-08-14</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://govapps-plugin.pons-llc.com/articles/organization-code-lookup/</loc>
-    <lastmod>2026-08-14</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://govapps-plugin.pons-llc.com/articles/organization-inquiry/</loc>
-    <lastmod>2026-08-14</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://govapps-plugin.pons-llc.com/articles/plugin-security-checklist/</loc>
-    <lastmod>2026-08-13</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://govapps-plugin.pons-llc.com/articles/related-record-summary/</loc>
-    <lastmod>2026-08-14</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://govapps-plugin.pons-llc.com/articles/required-condition/</loc>
-    <lastmod>2026-08-13</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://govapps-plugin.pons-llc.com/articles/self-lookup/</loc>
-    <lastmod>2026-08-13</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://govapps-plugin.pons-llc.com/articles/subtable-sort/</loc>
-    <lastmod>2026-08-13</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://govapps-plugin.pons-llc.com/articles/tab-layout/</loc>
-    <lastmod>2026-08-13</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://govapps-plugin.pons-llc.com/articles/text-extract-number/</loc>
-    <lastmod>2026-08-13</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://govapps-plugin.pons-llc.com/articles/text-split/</loc>
-    <lastmod>2026-08-13</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://govapps-plugin.pons-llc.com/articles/user-info-lookup/</loc>
-    <lastmod>2026-08-14</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://govapps-plugin.pons-llc.com/articles/wareki-date/</loc>
-    <lastmod>2026-08-13</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

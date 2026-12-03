@@ -832,5 +832,21 @@
       "ガバナンス"
     ],
     "video": "https://vimeo.com/1237894847"
+  },
+  {
+    "id": "map_display_free",
+    "name": "地図表示プラグイン 無料版",
+    "description": "一覧・詳細画面のレコードを地図にピンで表示し、追加・編集画面では地図をクリックして緯度・経度を入力できるプラグイン。背景は国土地理院の淡色地図で、Google MapsのAPIキーは不要。合同会社Ponsの製品サイトで配布(MITライセンス、有料版の案内が一部表示されます)。",
+    "version": "1.0.0",
+    "publishedAt": "2026-12-03",
+    "zip": "https://www.pons-llc.com/kintone-plugins/map-display/free/",
+    "page": "plugins/map_display_free/index.html",
+    "category": "レイアウト・表示",
+    "tags": [
+      "地図表示",
+      "位置情報取得",
+      "外部配布"
+    ],
+    "external": true
   }
 ]
