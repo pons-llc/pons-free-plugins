@@ -374,6 +374,56 @@ a {
   white-space: nowrap;
 }
 
+/* 地図表示プラグイン(無料版、合同会社Pons)の案内。トップページのヒーローの下に置く */
+.map-free-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(135deg, #eef8ec, #fffbea);
+  border: 1px solid #cfe3c6;
+  border-radius: 4px;
+  padding: 16px;
+  margin-bottom: 24px;
+  color: #333;
+  text-decoration: none;
+}
+
+.map-free-cta:hover {
+  border-color: #3498db;
+}
+
+.map-free-cta-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1 1 320px;
+}
+
+.map-free-cta-label {
+  align-self: flex-start;
+  font-size: 11px;
+  font-weight: bold;
+  color: #fff;
+  background: #2e8b57;
+  border-radius: 2px;
+  padding: 1px 6px;
+}
+
+.map-free-cta-text strong {
+  font-size: 15px;
+}
+
+.map-free-cta-text span:not(.map-free-cta-label) {
+  font-size: 12px;
+  color: #666;
+}
+
+.map-free-cta-btn {
+  white-space: nowrap;
+}
+
 .chip {
   display: inline-block;
   padding: 4px 12px;
@@ -820,6 +870,12 @@ section.plugin-section h3 {
   color: #333;
   font-size: 13px;
   background: #fbfcfc;
+}
+
+.related-service-card.is-map-free {
+  border-color: #cfe3c6;
+  background: linear-gradient(135deg, #eef8ec, #fffbea);
+  font-weight: bold;
 }
 
 .related-service-card:hover {
