@@ -5,7 +5,7 @@
     "description": "box・googleドライブをレコード画面に埋め込むプラグイン",
     "version": "0.1.0",
     "publishedAt": "2026-07-10",
-    "zip": "plugins/box_gdrive_iframe/plugin.zip",
+    "zip": "plugins/box_gdrive_iframe/box_gdrive_iframe.zip",
     "page": "plugins/box_gdrive_iframe/index.html",
     "category": "ファイル・埋め込み",
     "tags": [
@@ -20,7 +20,7 @@
     "description": "日付・日時フィールドの値を和暦(または西暦・和暦併記)の文字列に変換し、指定した文字列フィールドへ自動入力するプラグイン",
     "version": "1",
     "publishedAt": "2026-07-10",
-    "zip": "plugins/wareki_date_format/plugin.zip",
+    "zip": "plugins/wareki_date_format/wareki_date_format.zip",
     "page": "plugins/wareki_date_format/index.html",
     "category": "日付・書式",
     "tags": [
@@ -35,7 +35,7 @@
     "description": "文字列フィールドの値を指定した記号・文字または正規表現で分割し、複数の出力先フィールドへ順番に格納するプラグイン",
     "version": "0.1.0",
     "publishedAt": "2026-07-10",
-    "zip": "plugins/text_split/plugin.zip",
+    "zip": "plugins/text_split/text_split.zip",
     "page": "plugins/text_split/index.html",
     "category": "文字列処理",
     "tags": [
@@ -50,7 +50,7 @@
     "description": "元の文字列フィールドから指定した位置・文字数の部分文字列を取り出し、出力先フィールドへ格納するプラグイン",
     "version": "0.1.0",
     "publishedAt": "2026-07-10",
-    "zip": "plugins/text_slice/plugin.zip",
+    "zip": "plugins/text_slice/text_slice.zip",
     "page": "plugins/text_slice/index.html",
     "category": "文字列処理",
     "tags": [
@@ -65,7 +65,7 @@
     "description": "サブテーブルの行を複数列の条件でソートするプラグイン。保存時に自動ソート、またはボタンで任意実行できる",
     "version": "0.1.0",
     "publishedAt": "2026-07-10",
-    "zip": "plugins/subtable_sort/plugin.zip",
+    "zip": "plugins/subtable_sort/subtable_sort.zip",
     "page": "plugins/subtable_sort/index.html",
     "category": "サブテーブル",
     "tags": [
@@ -80,7 +80,7 @@
     "description": "サブテーブルの中から条件に一致する1行を探し、その行の値をテーブル外のフィールドへ自動入力するプラグイン",
     "version": "0.1.0",
     "publishedAt": "2026-07-10",
-    "zip": "plugins/subtable_lookup/plugin.zip",
+    "zip": "plugins/subtable_lookup/subtable_lookup.zip",
     "page": "plugins/subtable_lookup/index.html",
     "category": "サブテーブル",
     "tags": [
@@ -95,7 +95,7 @@
     "description": "あるフィールドの値に応じて、別のフィールドの選択肢をモーダルで絞り込んで選び直させるプラグイン",
     "version": "1.0.0",
     "publishedAt": "2026-07-10",
-    "zip": "plugins/narrowDown/plugin.zip",
+    "zip": "plugins/narrowDown/narrowDown.zip",
     "page": "plugins/narrowDown/index.html",
     "category": "入力制御",
     "tags": [
@@ -110,7 +110,7 @@
     "description": "あるフィールドが特定の値のとき、指定した別のフィールドを必須項目にするプラグイン",
     "version": "1.0.0",
     "publishedAt": "2026-07-10",
-    "zip": "plugins/requiredCondition/plugin.zip",
+    "zip": "plugins/requiredCondition/requiredCondition.zip",
     "page": "plugins/requiredCondition/index.html",
     "category": "入力制御",
     "tags": [
@@ -125,7 +125,7 @@
     "description": "あるフィールドが特定の値のとき、指定した別のフィールドを非表示にするプラグイン",
     "version": "1.0.0",
     "publishedAt": "2026-07-10",
-    "zip": "plugins/setFieldShown/plugin.zip",
+    "zip": "plugins/setFieldShown/setFieldShown.zip",
     "page": "plugins/setFieldShown/index.html",
     "category": "入力制御",
     "tags": [
@@ -140,7 +140,7 @@
     "description": "スペースフィールドにタブUIを描画し、タブごとにフィールド(通常のフィールド・ラベル・スペース・罫線)の表示/非表示を切り替えるプラグイン",
     "version": "1",
     "publishedAt": "2026-07-10",
-    "zip": "plugins/tab_layout/plugin.zip",
+    "zip": "plugins/tab_layout/tab_layout.zip",
     "page": "plugins/tab_layout/index.html",
     "category": "レイアウト・表示",
     "tags": [
@@ -155,7 +155,7 @@
     "description": "同一アプリ内の他レコードをキー一致で検索し、一致したレコードの値を自レコードへ反映するプラグイン",
     "version": "1",
     "publishedAt": "2026-07-10",
-    "zip": "plugins/self_lookup/plugin.zip",
+    "zip": "plugins/self_lookup/self_lookup.zip",
     "page": "plugins/self_lookup/index.html",
     "category": "データ連携",
     "tags": [
@@ -170,7 +170,7 @@
     "description": "ドロップダウン・ラジオボタン・プロセス管理のステータスの値に応じて、矢羽根(進捗インジケーター)をレコードのヘッダーメニューに表示するプラグイン",
     "version": "1",
     "publishedAt": "2026-07-10",
-    "zip": "plugins/status_arrow/plugin.zip",
+    "zip": "plugins/status_arrow/status_arrow.zip",
     "page": "plugins/status_arrow/index.html",
     "category": "レイアウト・表示",
     "tags": [
@@ -185,7 +185,7 @@
     "description": "関連レコード一覧フィールドが参照する先のアプリのレコードを件数・合計・平均で集計し、自アプリの指定フィールドへ書き込むプラグイン",
     "version": "1",
     "publishedAt": "2026-07-11",
-    "zip": "plugins/related_record_summary/plugin.zip",
+    "zip": "plugins/related_record_summary/related_record_summary.zip",
     "page": "plugins/related_record_summary/index.html",
     "category": "データ連携",
     "tags": [
@@ -200,7 +200,7 @@
     "description": "文字列1行またはユーザー選択フィールドに入力されたユーザーコードをもとに、氏名・メールアドレス・所属・グループなどのユーザー情報を別の文字列フィールドへ自動入力するプラグイン",
     "version": "1",
     "publishedAt": "2026-07-11",
-    "zip": "plugins/user_info_lookup/plugin.zip",
+    "zip": "plugins/user_info_lookup/user_info_lookup.zip",
     "page": "plugins/user_info_lookup/index.html",
     "category": "データ連携",
     "tags": [
@@ -215,7 +215,7 @@
     "description": "文字列1行または組織選択フィールドに入力された組織コードをもとに、組織名・説明・親組織の情報を別の文字列フィールドへ自動入力するプラグイン",
     "version": "1",
     "publishedAt": "2026-07-11",
-    "zip": "plugins/org_lookup/plugin.zip",
+    "zip": "plugins/org_lookup/org_lookup.zip",
     "page": "plugins/org_lookup/index.html",
     "category": "データ連携",
     "tags": [
@@ -230,7 +230,7 @@
     "description": "レコード追加・編集画面にフローティングボタンを設置し、指定したフィールドだけを画面右端のパネルにまとめて表示して入力しやすくするプラグイン",
     "version": "1",
     "publishedAt": "2026-07-12",
-    "zip": "plugins/field_input_panel/plugin.zip",
+    "zip": "plugins/field_input_panel/field_input_panel.zip",
     "page": "plugins/field_input_panel/index.html",
     "category": "入力制御",
     "tags": [
@@ -245,7 +245,7 @@
     "description": "日時・時刻フィールドから時間帯(例: 09:00〜10:00)を自動算出するドロップダウン・数値フィールドを保存時に自動作成し、値を自動入力するプラグイン",
     "version": "1",
     "publishedAt": "2026-07-12",
-    "zip": "plugins/time_band_aggregator/plugin.zip",
+    "zip": "plugins/time_band_aggregator/time_band_aggregator.zip",
     "page": "plugins/time_band_aggregator/index.html",
     "category": "日付・書式",
     "tags": [
@@ -260,7 +260,7 @@
     "description": "レコード印刷画面で、あらかじめ設定画面でチェックしておいたフィールドを非表示にできるプラグイン",
     "version": "1.0.0",
     "publishedAt": "2026-07-12",
-    "zip": "plugins/printSelect/plugin.zip",
+    "zip": "plugins/printSelect/printSelect.zip",
     "page": "plugins/printSelect/index.html",
     "category": "レイアウト・表示",
     "tags": [
@@ -275,7 +275,7 @@
     "description": "ドロップダウン・ラジオボタン・プロセス管理のステータスが指定した値に変わったとき、くす玉・クラッカー・紙吹雪のお祝い演出をレコード画面に表示するプラグイン",
     "version": "1",
     "publishedAt": "2026-07-12",
-    "zip": "plugins/status_celebration/plugin.zip",
+    "zip": "plugins/status_celebration/status_celebration.zip",
     "page": "plugins/status_celebration/index.html",
     "category": "レイアウト・表示",
     "tags": [
@@ -290,7 +290,7 @@
     "description": "レコードの保存・削除・プロセス管理のアクション実行時に確認ダイアログを表示し、キャンセルを選ぶと処理を中止できるプラグイン(レコード一覧からの削除の確認のみPC専用)",
     "version": "2",
     "publishedAt": "2026-07-13",
-    "zip": "plugins/confirm_modal/plugin.zip",
+    "zip": "plugins/confirm_modal/confirm_modal.zip",
     "page": "plugins/confirm_modal/index.html",
     "category": "入力制御",
     "tags": [
@@ -305,7 +305,7 @@
     "description": "レコード一覧画面(表形式)で、条件に一致する行を指定した色で強調表示するプラグイン",
     "version": "1",
     "publishedAt": "2026-07-13",
-    "zip": "plugins/list_highlight/plugin.zip",
+    "zip": "plugins/list_highlight/list_highlight.zip",
     "page": "plugins/list_highlight/index.html",
     "category": "レイアウト・表示",
     "tags": [
@@ -320,7 +320,7 @@
     "description": "レコード追加・編集画面を開いたとき、選んだルックアップフィールド(サブテーブル内含む)を自動的に再取得(再ルックアップ)するプラグイン。発動タイミングはフィールドごとに選択可能",
     "version": "2",
     "publishedAt": "2026-07-13",
-    "zip": "plugins/auto_lookup/plugin.zip",
+    "zip": "plugins/auto_lookup/auto_lookup.zip",
     "page": "plugins/auto_lookup/index.html",
     "category": "データ連携",
     "tags": [
@@ -335,7 +335,7 @@
     "description": "文字列フィールドの値から数字(半角・全角・漢数字)の連続を左から順に抽出し、複数の出力先フィールドへ格納するプラグイン",
     "version": "1",
     "publishedAt": "2026-07-13",
-    "zip": "plugins/number_extract/plugin.zip",
+    "zip": "plugins/number_extract/number_extract.zip",
     "page": "plugins/number_extract/index.html",
     "category": "文字列処理",
     "tags": [
@@ -350,7 +350,7 @@
     "description": "gBizINFO REST API v2を利用し、法人番号から法人情報を、法人名から法人番号を検索して自動入力するプラグイン",
     "version": "1",
     "publishedAt": "2026-07-14",
-    "zip": "plugins/biz_code_search/plugin.zip",
+    "zip": "plugins/biz_code_search/biz_code_search.zip",
     "page": "plugins/biz_code_search/index.html",
     "category": "データ連携",
     "tags": [
@@ -364,7 +364,7 @@
     "description": "APIキー・APIトークン不要で、会計年度(4月始まり)でリセットされる和暦+セグメント文字列+連番を自動採番するプラグイン。採番タイミングは保存時・ボタン押下時・ステータス変化時から選べる",
     "version": "1",
     "publishedAt": "2026-07-14",
-    "zip": "plugins/fiscal_year_numbering/plugin.zip",
+    "zip": "plugins/fiscal_year_numbering/fiscal_year_numbering.zip",
     "page": "plugins/fiscal_year_numbering/index.html",
     "category": "自動採番",
     "tags": [
@@ -378,7 +378,7 @@
     "description": "プロセス管理のアクション実行ごとに、実行前後のステータス・実行ユーザー・役職・実行日時をサブテーブルへ自動記録するプラグイン",
     "version": "2",
     "publishedAt": "2026-07-17",
-    "zip": "plugins/approval_history/plugin.zip",
+    "zip": "plugins/approval_history/approval_history.zip",
     "page": "plugins/approval_history/index.html",
     "category": "サブテーブル",
     "tags": [
@@ -393,7 +393,7 @@
     "description": "kintone環境にインストール済みのプラグインと、それを利用しているアプリの一覧を台帳アプリに自動収集し、簡易AI検索やAI用データダウンロードで探せるようにするプラグイン",
     "version": "1",
     "publishedAt": "2026-07-19",
-    "zip": "plugins/plugin_catalog_builder/plugin.zip",
+    "zip": "plugins/plugin_catalog_builder/plugin_catalog_builder.zip",
     "page": "plugins/plugin_catalog_builder/index.html",
     "category": "プラグイン管理",
     "tags": [
@@ -408,7 +408,7 @@
     "description": "レコードの値の条件によって、レコード詳細・編集画面のサイドバー(コメント欄・変更履歴)の表示状態を自動的に切り替えるプラグイン(PC専用)",
     "version": "1",
     "publishedAt": "2026-07-24",
-    "zip": "plugins/sidebar_toggle/plugin.zip",
+    "zip": "plugins/sidebar_toggle/sidebar_toggle.zip",
     "page": "plugins/sidebar_toggle/index.html",
     "category": "レイアウト・表示",
     "tags": [
@@ -423,7 +423,7 @@
     "description": "レコードの値の条件によって、レコード画面のグループフィールドの開閉状態を自動的に切り替えるプラグイン(PC・モバイル対応)",
     "version": "1",
     "publishedAt": "2026-07-24",
-    "zip": "plugins/group_field_toggle/plugin.zip",
+    "zip": "plugins/group_field_toggle/group_field_toggle.zip",
     "page": "plugins/group_field_toggle/index.html",
     "category": "レイアウト・表示",
     "tags": [
@@ -438,7 +438,7 @@
     "description": "レコードの値の条件によって、追加・編集・コピー(再利用)ボタンの表示/非表示を自動的に切り替えるプラグイン(コピーボタンの制御はPC専用)",
     "version": "1",
     "publishedAt": "2026-07-24",
-    "zip": "plugins/record_button_toggle/plugin.zip",
+    "zip": "plugins/record_button_toggle/record_button_toggle.zip",
     "page": "plugins/record_button_toggle/index.html",
     "category": "レイアウト・表示",
     "tags": [
@@ -453,7 +453,7 @@
     "description": "「依頼アプリ」「回答アプリ」の2つだけで、部署間の照会(調査依頼)・回答業務をノーコードで動的フォーム化できるプラグイン",
     "version": "5",
     "publishedAt": "2026-07-21",
-    "zip": "plugins/research_and_answer/plugin.zip",
+    "zip": "plugins/research_and_answer/research_and_answer.zip",
     "page": "plugins/research_and_answer/index.html",
     "category": "データ連携",
     "tags": [
@@ -467,7 +467,7 @@
     "description": "レコード削除の直前に、削除されるレコードの内容(添付ファイルを含む)をzipダウンロードまたは別アプリへのアーカイブで必ずバックアップしてから削除を許可するプラグイン",
     "version": "1",
     "publishedAt": "2026-07-24",
-    "zip": "plugins/delete_backup/plugin.zip",
+    "zip": "plugins/delete_backup/delete_backup.zip",
     "page": "plugins/delete_backup/index.html",
     "category": "データ連携",
     "tags": [
@@ -482,7 +482,7 @@
     "description": "レコード一覧画面のボタン押下で、3〜8角形のレーダーチャートを別タブの自己完結HTMLとして生成するプラグイン",
     "version": "1",
     "publishedAt": "2026-07-25",
-    "zip": "plugins/radar_chart_view/plugin.zip",
+    "zip": "plugins/radar_chart_view/radar_chart_view.zip",
     "page": "plugins/radar_chart_view/index.html",
     "category": "レイアウト・表示",
     "tags": [
@@ -497,7 +497,7 @@
     "description": "アプリの設計情報(フィールド・設定・カスタマイズ・アクセス権・通知・導入プラグイン一覧)を、関連アプリの分も含めてNotebookLMなど外部AIツール向けの.txt/.md形式でzipダウンロードするプラグイン",
     "version": "1",
     "publishedAt": "2026-07-26",
-    "zip": "plugins/notebooklm_export/plugin.zip",
+    "zip": "plugins/notebooklm_export/notebooklm_export.zip",
     "page": "plugins/notebooklm_export/index.html",
     "category": "プラグイン管理",
     "tags": [
@@ -512,7 +512,7 @@
     "description": "Gemini Canvas等で生成したHTML/CSS/JS(Reactを含む)を文字列複数行フィールドに貼り付けると、レコード詳細画面からsandbox化した別タブで実行できるプラグイン",
     "version": "1",
     "publishedAt": "2026-08-03",
-    "zip": "plugins/genai_app_share/plugin.zip",
+    "zip": "plugins/genai_app_share/genai_app_share.zip",
     "page": "plugins/genai_app_share/index.html",
     "category": "ファイル・埋め込み",
     "tags": [
@@ -527,7 +527,7 @@
     "description": "レコード一覧画面のボタン押下で、設定した条件に一致する全レコードのDATE/DATETIMEフィールドへ現在の日付・日時を一括書き込みするプラグイン",
     "version": "1",
     "publishedAt": "2026-08-08",
-    "zip": "plugins/age_grade_field_update/plugin.zip",
+    "zip": "plugins/age_grade_field_update/age_grade_field_update.zip",
     "page": "plugins/age_grade_field_update/index.html",
     "category": "日付・書式",
     "tags": [
@@ -542,7 +542,7 @@
     "description": "レコード一覧画面のボタン押下で、対象フィールドの値を確認ダイアログでその都度入力し、一覧画面の現在の絞り込み条件に一致する全レコードへ一括で書き込むプラグイン",
     "version": "1",
     "publishedAt": "2026-08-08",
-    "zip": "plugins/bulk_field_update/plugin.zip",
+    "zip": "plugins/bulk_field_update/bulk_field_update.zip",
     "page": "plugins/bulk_field_update/index.html",
     "video": "https://vimeo.com/1216695597",
     "category": "一括更新",
@@ -558,7 +558,7 @@
     "description": "文字列(1行)・文字列(複数行)フィールドの値を、ブラウザ内でパスフレーズによりAES-256-GCM暗号化してから保存するプラグイン。パスフレーズはどこにも保存されません。",
     "version": "1",
     "publishedAt": "2026-08-12",
-    "zip": "plugins/field_encryption/plugin.zip",
+    "zip": "plugins/field_encryption/field_encryption.zip",
     "page": "plugins/field_encryption/index.html",
     "category": "セキュリティ",
     "tags": [
@@ -572,7 +572,7 @@
     "description": "レコード一覧画面のボタン押下で、ユーザー・組織・グループへの割り当てや、日付/時刻の繰り返し(定例)日程に応じて複数レコードを一括作成するプラグイン。会議室の予約枠作成や、日報の事前作成による提出状況の可視化などに使えます。",
     "version": "1",
     "publishedAt": "2026-08-12",
-    "zip": "plugins/bulk_record_creation/plugin.zip",
+    "zip": "plugins/bulk_record_creation/bulk_record_creation.zip",
     "page": "plugins/bulk_record_creation/index.html",
     "category": "一括作成",
     "tags": [
@@ -588,7 +588,7 @@
     "description": "レコード一覧画面に、グループ分け・色分け(凡例付き)・週表示/日表示に対応した詳細なカレンダーを表示するプラグイン。REST APIを一切使わずJavaScript APIのみで実現しているため、表示は一覧の現在ページから最大100件までです。",
     "version": "1",
     "publishedAt": "2026-08-12",
-    "zip": "plugins/calendar_view/plugin.zip",
+    "zip": "plugins/calendar_view/calendar_view.zip",
     "page": "plugins/calendar_view/index.html",
     "category": "レイアウト・表示",
     "tags": [
@@ -604,7 +604,7 @@
     "description": "一覧(View)ごとに予算額と集計対象フィールドを設定し、絞り込み条件に該当するレコードの合計値を予算に対する使用率メーターで表示するプラグイン。許可グループ限定の「すべての予算を確認」ボタンで複数の一覧の予算をまとめて確認することもできます。",
     "version": "1",
     "publishedAt": "2026-08-13",
-    "zip": "plugins/budget_meter/plugin.zip",
+    "zip": "plugins/budget_meter/budget_meter.zip",
     "page": "plugins/budget_meter/index.html",
     "category": "レイアウト・表示",
     "tags": [
@@ -620,7 +620,7 @@
     "description": "プロセス管理を有効にすると自動的に作成される「（作業者が自分）」一覧に一括承認ボタンを設置し、現在のステータスごとにグループ分けしたモーダルでチェックボックスにより対象レコードを選択、グループごとに実行可能なプロセス管理のアクションを選んで最終確認のうえ一括実行するプラグイン。モーダルに表示する項目は設定画面から選択できます。",
     "version": "1",
     "publishedAt": "2026-08-13",
-    "zip": "plugins/bulk_approval/plugin.zip",
+    "zip": "plugins/bulk_approval/bulk_approval.zip",
     "page": "plugins/bulk_approval/index.html",
     "category": "一括更新",
     "tags": [
@@ -636,7 +636,7 @@
     "description": "レコード一覧画面に、グループ分け・担当者表示・期限超過マークに対応したカンバンボードを表示するプラグイン。REST APIを一切使わずJavaScript APIのみで実現しています。",
     "version": "1",
     "publishedAt": "2026-08-13",
-    "zip": "plugins/kanban_view/plugin.zip",
+    "zip": "plugins/kanban_view/kanban_view.zip",
     "page": "plugins/kanban_view/index.html",
     "category": "レイアウト・表示",
     "tags": [
@@ -651,7 +651,7 @@
     "description": "レコード一覧画面に「現在のクエリでダッシュボードを作成」ボタンを追加し、AIとのチャットでKPI・グラフ・表・地図のダッシュボードを組み立てるプラグイン。利用にはご自身のGemini/OpenAI/Claude APIキーが必要です。",
     "version": "1",
     "publishedAt": "2026-08-15",
-    "zip": "plugins/natural_text_dashboard/plugin.zip",
+    "zip": "plugins/natural_text_dashboard/natural_text_dashboard.zip",
     "page": "plugins/natural_text_dashboard/index.html",
     "category": "データ分析",
     "tags": [
@@ -667,7 +667,7 @@
     "description": "基準アプリに登録されている人が別のアプリにも提出しているかを突き合わせ、「提出済/未提出」の一覧を作成するプラグイン。アプリと絞り込み条件はレコード一覧のURLを貼り付けるだけで指定でき、突合の設定はレコードごとに持てます。結果は実行のたびに履歴として蓄積されます。",
     "version": "1",
     "publishedAt": "2026-08-18",
-    "zip": "plugins/cross_app_check/plugin.zip",
+    "zip": "plugins/cross_app_check/cross_app_check.zip",
     "page": "plugins/cross_app_check/index.html",
     "category": "データ分析",
     "tags": [
@@ -682,7 +682,7 @@
     "description": "基準となる日付/日時フィールドの値に、固定値または数値・計算フィールドの値(日数または分数)をプラスマイナスして、別の日付/日時フィールドへ保存時に自動入力するプラグイン。計算フィールドの日付演算では使えない「今日」「今月」等の動的な絞り込みに対応できます。",
     "version": "1",
     "publishedAt": "2026-08-20",
-    "zip": "plugins/date_offset_autofill/plugin.zip",
+    "zip": "plugins/date_offset_autofill/date_offset_autofill.zip",
     "page": "plugins/date_offset_autofill/index.html",
     "category": "日付・書式",
     "tags": [
@@ -697,7 +697,7 @@
     "description": "kintoneのレコード情報から見積書・請求書などの帳票を、外部の生成AIを使わずドラッグ&ドロップでノーコード作成できるプラグイン。PDF出力・添付ファイルへの自動保存、テーブル明細の単位・桁区切り表示にも対応しています。",
     "version": "1",
     "publishedAt": "2026-08-21",
-    "zip": "plugins/report_prompt_builder/plugin.zip",
+    "zip": "plugins/report_prompt_builder/report_prompt_builder.zip",
     "page": "plugins/report_prompt_builder/index.html",
     "category": "帳票・出力",
     "tags": [
@@ -712,7 +712,7 @@
     "description": "レコード保存時に端末の位置情報(緯度・経度)を自動取得し、指定した数値フィールドへ書き込むプラグイン。出退勤や現場作業の証跡取得に使えます。緯度・経度フィールドは常に非表示になり、地図表示にも対応しています。",
     "version": "2",
     "publishedAt": "2026-08-22",
-    "zip": "plugins/geo_checkin/plugin.zip",
+    "zip": "plugins/geo_checkin/geo_checkin.zip",
     "page": "plugins/geo_checkin/index.html",
     "category": "入力制御",
     "tags": [
@@ -727,7 +727,7 @@
     "description": "文字列(複数行)またはリッチエディターフィールドに、他フィールドの値を埋め込める定型文(テンプレート)を挿入するプラグイン。ラジオボタンの選択肢に応じた自動選択や、サブテーブルの行を展開して繰り返し挿入する機能にも対応しています。",
     "version": "1",
     "publishedAt": "2026-08-27",
-    "zip": "plugins/template_insert/plugin.zip",
+    "zip": "plugins/template_insert/template_insert.zip",
     "page": "plugins/template_insert/index.html",
     "category": "文字列処理",
     "tags": [
@@ -743,7 +743,7 @@
     "description": "プロセス管理のアクションボタンを実行したとき、指定した条件(アクション名・変更前ステータス・変更後ステータス、各項目内はOR・項目間はAND)に一致する場合のみ、対象フィールドの値を自動的に設定・クリアするプラグイン。日付/日時フィールドは実行時点・作成日時・更新日時・特定のフィールドを基準に加減算できます。",
     "version": "2",
     "publishedAt": "2026-09-14",
-    "zip": "plugins/process_action_autofill/plugin.zip",
+    "zip": "plugins/process_action_autofill/process_action_autofill.zip",
     "page": "plugins/process_action_autofill/index.html",
     "category": "データ連携",
     "tags": [
@@ -759,7 +759,7 @@
     "description": "関連する顧客マスタや過去の履歴を確認したいだけなのに、別アプリ・別タブをいちいち開き直すのは面倒じゃないですか?このプラグインなら、レコード編集・新規作成画面のサイドパネルにそのままモバイル版画面を表示でき、関連アプリを見ながら手元の作業を進められます(PC専用)。",
     "version": "4",
     "publishedAt": "2026-09-24",
-    "zip": "plugins/sidebar_mobile_view/plugin.zip",
+    "zip": "plugins/sidebar_mobile_view/sidebar_mobile_view.zip",
     "page": "plugins/sidebar_mobile_view/index.html",
     "category": "レイアウト・表示",
     "tags": [
@@ -775,7 +775,7 @@
     "description": "文字列1行フィールドに、禁止する文字種(半角/全角のひらがな・カタカナ・英数字・記号、全角すべて・半角すべて・スペースの計10種類)をチェックボックスで指定できるプラグイン。値の変更時・保存時にチェックし、禁止文字が含まれていればフィールドにエラーを表示して保存をブロックします(PC・モバイル対応)。",
     "version": "2",
     "publishedAt": "2026-09-18",
-    "zip": "plugins/input_format_rule/plugin.zip",
+    "zip": "plugins/input_format_rule/input_format_rule.zip",
     "page": "plugins/input_format_rule/index.html",
     "category": "入力制御",
     "tags": [
@@ -791,7 +791,7 @@
     "description": "レコード詳細画面で、フィールドやテーブルの行ごとの修正指摘と解決内容を下書きし、まとめて登録できるプラグイン(API実行は通常1回)。未解決の指摘がある箇所には赤いバツ、解決済みには緑のチェックを表示し、指摘日時・指摘者・指摘内容・解決状況・解決内容・対応者・解決日時を「指摘履歴」サブテーブルに残します(サブテーブルは設定保存時に自動作成)。",
     "version": "4",
     "publishedAt": "2026-10-01",
-    "zip": "plugins/record_review/plugin.zip",
+    "zip": "plugins/record_review/record_review.zip",
     "page": "plugins/record_review/index.html",
     "category": "入力制御",
     "tags": [
@@ -807,7 +807,7 @@
     "description": "人物・婚姻・離婚・内縁・別居・養子・里子・親密/対立/疎遠/断絶・同居・メモを画面で入力すると、レコードのスペースフィールドにジェノグラム(家族関係図)を世代ごとに自動配置して描画するプラグイン。データは文字列(複数行)フィールドにJSONで保存。画像(PNG)保存・印刷に対応し、kintoneが無い環境向けにオフラインで使える1ファイルのWebアプリ版もあります。",
     "version": "1",
     "publishedAt": "2026-10-20",
-    "zip": "plugins/genogram/plugin.zip",
+    "zip": "plugins/genogram/genogram.zip",
     "page": "plugins/genogram/index.html",
     "category": "レイアウト・表示",
     "tags": [
@@ -823,7 +823,7 @@
     "description": "アプリのフィールド設定・一覧の変更をレコードで依頼・承認し、プロセス管理で「完了」になったときにREST APIで対象アプリへ自動反映(アプリの更新まで)するプラグイン。フィールド名・コード・必須・重複禁止・初期値・選択肢・文字数/値の範囲・削除と、一覧の作成・修正・削除(一覧画面のURLから条件を変換)に対応。依頼レコードがアプリ設定の変更履歴になり、ガバナンス・監査対応に使えます。",
     "version": "1",
     "publishedAt": "2026-10-21",
-    "zip": "plugins/app_settings_request/plugin.zip",
+    "zip": "plugins/app_settings_request/app_settings_request.zip",
     "page": "plugins/app_settings_request/index.html",
     "category": "プラグイン管理",
     "tags": [

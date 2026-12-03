@@ -3,7 +3,7 @@
 > 合同会社Pons(kintoneオフィシャルパートナー)が運営する、無料のkintoneプラグイン集です。すべてのプラグインが無料・広告なしで、ソースコードをGitHubで公開しており(オープンソース)、kintoneセキュアコーディングガイドラインに沿ったセキュリティレビューの結果を各プラグインのページに掲載しています。
 
 - 対象: サイボウズ社のクラウドサービス「kintone」の利用者(自治体・企業・団体)。各プラグインのページに、機能・ユースケース・セットアップ手順・セキュリティレビュー結果・kintone REST APIの実行数を記載しています。
-- 導入方法: 各プラグインのページの「ダウンロード」から plugin.zip を取得し、kintoneの「kintoneシステム管理」→「プラグイン」で読み込んだあと、アプリの設定の「プラグイン」で追加・設定します。
+- 導入方法: 各プラグインのページの「ダウンロード」からプラグインのzipファイル(<プラグインID>.zip)を取得し、kintoneの「kintoneシステム管理」→「プラグイン」で読み込んだあと、アプリの設定の「プラグイン」で追加・設定します。
 - ソースコード: https://github.com/pons-llc/pons-free-plugins (プラグインごとのディレクトリに仕様メモ idea.md とセキュリティチェックリスト security-checklist.md があります)
 - ライセンス: 公開しているプラグインはすべて Apache License 2.0(改変・複製・商用利用も可)
 - 不具合報告・改善要望: https://github.com/pons-llc/pons-free-plugins/issues
@@ -17,7 +17,7 @@
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/box_gdrive_iframe/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/box_gdrive_iframe/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/box_gdrive_iframe/box_gdrive_iframe.zip
 カテゴリ: ファイル・埋め込み / タグ: ファイル管理、埋め込み表示 / v0.1.0 / 公開 2026-07-10
 
 ## box・googleドライブ埋め込みプラグイン（無料）
@@ -114,7 +114,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/wareki_date_format/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/wareki_date_format/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/wareki_date_format/wareki_date_format.zip
 カテゴリ: 日付・書式 / タグ: 日付変換、自動入力 / v1 / 公開 2026-07-10
 
 ## 西暦和暦変換プラグイン（無料）
@@ -211,7 +211,7 @@ API実行数制限に影響することはありません。
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/text_split/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/text_split/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/text_split/text_split.zip
 カテゴリ: 文字列処理 / タグ: 文字列分割、自動入力 / v0.1.0 / 公開 2026-07-10
 
 ## スプリットプラグイン（無料）
@@ -301,7 +301,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/text_slice/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/text_slice/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/text_slice/text_slice.zip
 カテゴリ: 文字列処理 / タグ: 文字列抽出、自動入力 / v0.1.0 / 公開 2026-07-10
 
 ## RIGHT・LEFT・MID関数プラグイン（無料）
@@ -388,7 +388,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/subtable_sort/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/subtable_sort/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/subtable_sort/subtable_sort.zip
 カテゴリ: サブテーブル / タグ: サブテーブル整列、自動化 / v0.1.0 / 公開 2026-07-10
 
 ## サブテーブルソートプラグイン（無料）
@@ -478,7 +478,7 @@ API実行数制限に影響することはありません。
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/subtable_lookup/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/subtable_lookup/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/subtable_lookup/subtable_lookup.zip
 カテゴリ: サブテーブル / タグ: サブテーブル検索、自動入力 / v0.1.0 / 公開 2026-07-10
 
 ## サブテーブルルックアッププラグイン（無料）
@@ -561,7 +561,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/narrowDown/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/narrowDown/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/narrowDown/narrowDown.zip
 カテゴリ: 入力制御 / タグ: 選択肢絞込、入力補助 / v1.0.0 / 公開 2026-07-10
 
 ## 選択肢絞込プラグイン（無料）
@@ -640,7 +640,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/requiredCondition/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/requiredCondition/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/requiredCondition/requiredCondition.zip
 カテゴリ: 入力制御 / タグ: 条件付き必須、入力チェック / v1.0.0 / 公開 2026-07-10
 
 ## 条件つき必須プラグイン（無料）
@@ -721,7 +721,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/setFieldShown/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/setFieldShown/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/setFieldShown/setFieldShown.zip
 カテゴリ: 入力制御 / タグ: 条件付き非表示、表示制御 / v1.0.0 / 公開 2026-07-10
 
 ## 条件つき非表示プラグイン（無料）
@@ -803,7 +803,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/tab_layout/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/tab_layout/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/tab_layout/tab_layout.zip
 カテゴリ: レイアウト・表示 / タグ: タブ表示、表示切替 / v1 / 公開 2026-07-10
 
 ## タブ表示プラグイン（無料）
@@ -892,7 +892,7 @@ APIです。API実行数制限に影響することはありません。
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/self_lookup/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/self_lookup/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/self_lookup/self_lookup.zip
 カテゴリ: データ連携 / タグ: セルフルックアップ、自動入力 / v1 / 公開 2026-07-10
 
 ## セルフルックアッププラグイン（無料）
@@ -985,7 +985,7 @@ kintoneのAPI実行数制限にカウントされる点にご留意ください�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/status_arrow/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/status_arrow/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/status_arrow/status_arrow.zip
 カテゴリ: レイアウト・表示 / タグ: 進捗表示、矢羽根 / v1 / 公開 2026-07-10
 
 ## 矢羽プラグイン（無料）
@@ -1074,7 +1074,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/related_record_summary/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/related_record_summary/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/related_record_summary/related_record_summary.zip
 カテゴリ: データ連携 / タグ: 関連レコード集計、自動集計 / v1 / 公開 2026-07-11
 
 ## 関連レコード集計プラグイン（無料）
@@ -1168,7 +1168,7 @@ ceil(対象レコード数 × 集計設定数 ÷ 500)、書き戻しAPI回数 = 
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/user_info_lookup/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/user_info_lookup/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/user_info_lookup/user_info_lookup.zip
 カテゴリ: データ連携 / タグ: ユーザー情報、自動入力 / v1 / 公開 2026-07-11
 
 ## ユーザー情報ルックアッププラグイン（無料）
@@ -1259,7 +1259,7 @@ User API(`GET /v1/users.json`、内部向けラッパーの`kintone.api()`経由
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/org_lookup/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/org_lookup/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/org_lookup/org_lookup.zip
 カテゴリ: データ連携 / タグ: 組織情報、自動入力 / v1 / 公開 2026-07-11
 
 ## 組織ルックアッププラグイン（無料）
@@ -1348,7 +1348,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/field_input_panel/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/field_input_panel/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/field_input_panel/field_input_panel.zip
 カテゴリ: 入力制御 / タグ: まとめ入力、入力補助 / v1 / 公開 2026-07-12
 
 ## 入力補助サイドパネルプラグイン（無料）
@@ -1435,7 +1435,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/time_band_aggregator/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/time_band_aggregator/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/time_band_aggregator/time_band_aggregator.zip
 カテゴリ: 日付・書式 / タグ: 時間帯集計、自動フィールド作成 / v1 / 公開 2026-07-12
 
 ## 時間帯集計項目自動作成プラグイン（無料）
@@ -1524,7 +1524,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/printSelect/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/printSelect/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/printSelect/printSelect.zip
 カテゴリ: レイアウト・表示 / タグ: 印刷設定、表示制御 / v1.0.0 / 公開 2026-07-12
 
 ## 印刷選択プラグイン（無料）
@@ -1630,7 +1630,7 @@ GitHubのチェックリストに全項目を掲載しています。
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/status_celebration/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/status_celebration/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/status_celebration/status_celebration.zip
 カテゴリ: レイアウト・表示 / タグ: お祝い演出、ステータス / v1 / 公開 2026-07-12
 
 ## お祝いプラグイン（無料）
@@ -1713,7 +1713,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/confirm_modal/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/confirm_modal/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/confirm_modal/confirm_modal.zip
 カテゴリ: 入力制御 / タグ: 確認ダイアログ、誤操作防止 / v2 / 公開 2026-07-13
 
 ## モーダル確認プラグイン（無料）
@@ -1804,7 +1804,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/list_highlight/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/list_highlight/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/list_highlight/list_highlight.zip
 カテゴリ: レイアウト・表示 / タグ: 一覧強調、表示制御 / v1 / 公開 2026-07-13
 
 ## 一覧強調プラグイン（無料）
@@ -1890,7 +1890,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/auto_lookup/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/auto_lookup/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/auto_lookup/auto_lookup.zip
 カテゴリ: データ連携 / タグ: 自動ルックアップ、再取得 / v2 / 公開 2026-07-13
 
 ## 自動ルックアッププラグイン（無料）
@@ -1978,7 +1978,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/number_extract/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/number_extract/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/number_extract/number_extract.zip
 カテゴリ: 文字列処理 / タグ: 数字抽出、自動入力 / v1 / 公開 2026-07-13
 
 ## 数字抽出プラグイン（無料）
@@ -2065,7 +2065,7 @@ JavaScript APIのみで完結し、API実行数制限に影響することはあ
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/biz_code_search/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/biz_code_search/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/biz_code_search/biz_code_search.zip
 カテゴリ: データ連携 / タグ: 法人情報、自動入力 / v1 / 公開 2026-07-14
 
 ## 法人番号検索プラグイン（無料）
@@ -2154,7 +2154,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/fiscal_year_numbering/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/fiscal_year_numbering/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/fiscal_year_numbering/fiscal_year_numbering.zip
 カテゴリ: 自動採番 / タグ: 自動採番、APIキー不要 / v1 / 公開 2026-07-14
 
 ## 年度リセット自動採番プラグイン（無料）
@@ -2309,7 +2309,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/approval_history/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/approval_history/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/approval_history/approval_history.zip
 カテゴリ: サブテーブル / タグ: 決裁履歴、プロセス管理 / v2 / 公開 2026-07-17
 
 ## 決裁者稟議者記録プラグイン（無料）
@@ -2402,7 +2402,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/plugin_catalog_builder/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/plugin_catalog_builder/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/plugin_catalog_builder/plugin_catalog_builder.zip
 カテゴリ: プラグイン管理 / タグ: プラグイン一覧、AI検索 / v1 / 公開 2026-07-19
 
 ## プラグイン利用状況AI検索台帳プラグイン（無料）
@@ -2490,7 +2490,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/sidebar_toggle/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/sidebar_toggle/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/sidebar_toggle/sidebar_toggle.zip
 カテゴリ: レイアウト・表示 / タグ: サイドバー開閉、表示制御 / v1 / 公開 2026-07-24
 
 ## サイドバー（コメント欄・履歴）開閉プラグイン（無料）
@@ -2573,7 +2573,7 @@ REST API(`GET /k/v1/app/status.json`)を1回実行しますが、これは管理
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/group_field_toggle/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/group_field_toggle/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/group_field_toggle/group_field_toggle.zip
 カテゴリ: レイアウト・表示 / タグ: グループフィールド、表示制御 / v1 / 公開 2026-07-24
 
 ## グループフィールド開閉プラグイン（無料）
@@ -2658,7 +2658,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/record_button_toggle/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/record_button_toggle/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/record_button_toggle/record_button_toggle.zip
 カテゴリ: レイアウト・表示 / タグ: ボタン非表示、表示制御 / v1 / 公開 2026-07-24
 
 ## 追加・編集・コピーボタン非表示プラグイン（無料）
@@ -2744,7 +2744,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/research_and_answer/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/research_and_answer/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/research_and_answer/research_and_answer.zip
 カテゴリ: データ連携 / タグ: 照会回答、ノーコードフォーム / v5 / 公開 2026-07-21
 
 ## 照会回答パッケージプラグイン（無料）
@@ -2874,7 +2874,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/delete_backup/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/delete_backup/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/delete_backup/delete_backup.zip
 カテゴリ: データ連携 / タグ: 削除防止、バックアップ / v1 / 公開 2026-07-24
 
 ## 削除バックアッププラグイン（無料）
@@ -2965,7 +2965,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/radar_chart_view/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/radar_chart_view/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/radar_chart_view/radar_chart_view.zip
 カテゴリ: レイアウト・表示 / タグ: グラフ表示、集計 / v1 / 公開 2026-07-25
 
 ## レーダーチャートプラグイン（無料）
@@ -3055,7 +3055,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/notebooklm_export/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/notebooklm_export/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/notebooklm_export/notebooklm_export.zip
 カテゴリ: プラグイン管理 / タグ: 設計書、引き継ぎ / v1 / 公開 2026-07-26
 
 ## notebookLM用設計ファイルダウンロードプラグイン（無料）
@@ -3142,7 +3142,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/genai_app_share/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/genai_app_share/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/genai_app_share/genai_app_share.zip
 カテゴリ: ファイル・埋め込み / タグ: 生成AI、アプリ共有 / v1 / 公開 2026-08-03
 
 ## 生成AIアプリ共有プラグイン（無料）
@@ -3229,7 +3229,7 @@ API実行数とは無関係です)。
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/age_grade_field_update/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/age_grade_field_update/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/age_grade_field_update/age_grade_field_update.zip
 カテゴリ: 日付・書式 / タグ: 基準日更新、一括更新 / v1 / 公開 2026-08-08
 
 ## 年齢・学年フィールド計算用フィールド更新プラグイン（無料）
@@ -3315,7 +3315,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/bulk_field_update/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/bulk_field_update/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/bulk_field_update/bulk_field_update.zip
 カテゴリ: 一括更新 / タグ: 一括編集、絞り込み条件、ルックアップ / v1 / 公開 2026-08-08
 
 ## 特定フィールド一括更新プラグイン（無料）
@@ -3412,7 +3412,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/field_encryption/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/field_encryption/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/field_encryption/field_encryption.zip
 カテゴリ: セキュリティ / タグ: 暗号化、機密情報保護 / v1 / 公開 2026-08-12
 
 ## フィールド暗号化プラグイン（無料）
@@ -3501,7 +3501,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/bulk_record_creation/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/bulk_record_creation/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/bulk_record_creation/bulk_record_creation.zip
 カテゴリ: 一括作成 / タグ: 予約枠作成、定例タスク、組織階層選択 / v1 / 公開 2026-08-12
 
 ## レコード一括作成プラグイン（無料）
@@ -3602,7 +3602,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/calendar_view/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/calendar_view/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/calendar_view/calendar_view.zip
 カテゴリ: レイアウト・表示 / タグ: カレンダー表示、グループ分け、色分け / v1 / 公開 2026-08-12
 
 ## 詳細カレンダープラグイン（無料）
@@ -3699,7 +3699,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/budget_meter/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/budget_meter/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/budget_meter/budget_meter.zip
 カテゴリ: レイアウト・表示 / タグ: 予算管理、進捗メーター、一覧集計 / v1 / 公開 2026-08-13
 
 ## 予算管理プラグイン（無料）
@@ -3793,7 +3793,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/bulk_approval/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/bulk_approval/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/bulk_approval/bulk_approval.zip
 カテゴリ: 一括更新 / タグ: 一括承認、プロセス管理、ワークフロー / v1 / 公開 2026-08-13
 
 ## 一括承認プラグイン（無料）
@@ -3895,7 +3895,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/kanban_view/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/kanban_view/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/kanban_view/kanban_view.zip
 カテゴリ: レイアウト・表示 / タグ: カンバンボード、グループ分け、期限管理 / v1 / 公開 2026-08-13
 
 ## カンバンボードプラグイン（無料）
@@ -3987,7 +3987,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/natural_text_dashboard/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/natural_text_dashboard/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/natural_text_dashboard/natural_text_dashboard.zip
 カテゴリ: データ分析 / タグ: AI活用、ダッシュボード、自然言語 / v1 / 公開 2026-08-15
 
 ## AIダッシュボード for kintone（無料）
@@ -4089,7 +4089,7 @@ kintoneへの追加のREST API実行はありません。これとは別に、�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/cross_app_check/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/cross_app_check/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/cross_app_check/cross_app_check.zip
 カテゴリ: データ分析 / タグ: アプリ間突合、未提出チェック、名寄せ / v1 / 公開 2026-08-18
 
 ## アプリ間突合プラグイン（無料）
@@ -4225,7 +4225,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/date_offset_autofill/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/date_offset_autofill/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/date_offset_autofill/date_offset_autofill.zip
 カテゴリ: 日付・書式 / タグ: 期限日自動計算、日付演算、自動入力 / v1 / 公開 2026-08-20
 
 ## 日付自動入力プラグイン（無料）
@@ -4304,7 +4304,7 @@ API実行数制限に影響することはありません。
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/report_prompt_builder/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/report_prompt_builder/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/report_prompt_builder/report_prompt_builder.zip
 カテゴリ: 帳票・出力 / タグ: 見積書作成、PDF出力、ノーコード / v1 / 公開 2026-08-21
 
 ## 帳票ビルダープラグイン（無料）
@@ -4398,7 +4398,7 @@ config画面(設定時のみ)は、右側のプレビュー表示のために最
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/geo_checkin/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/geo_checkin/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/geo_checkin/geo_checkin.zip
 カテゴリ: 入力制御 / タグ: 位置情報取得、出退勤、証跡 / v2 / 公開 2026-08-22
 
 ## 位置情報強制登録プラグイン（無料）
@@ -4480,7 +4480,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/template_insert/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/template_insert/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/template_insert/template_insert.zip
 カテゴリ: 文字列処理 / タグ: 定型文挿入、プレースホルダー、自動入力 / v1 / 公開 2026-08-27
 
 ## テンプレート挿入プラグイン（無料）
@@ -4570,7 +4570,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/process_action_autofill/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/process_action_autofill/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/process_action_autofill/process_action_autofill.zip
 カテゴリ: データ連携 / タグ: プロセス管理、自動入力、ワークフロー / v2 / 公開 2026-09-14
 
 ## プロセスアクション自動入力プラグイン（無料）
@@ -4664,7 +4664,7 @@ REST API呼び出し(`GET /k/v1/preview/app/status.json`)を1回実行します�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/sidebar_mobile_view/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/sidebar_mobile_view/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/sidebar_mobile_view/sidebar_mobile_view.zip
 カテゴリ: レイアウト・表示 / タグ: サイドパネル、モバイル表示、表示切替 / v4 / 公開 2026-09-24
 
 ## サイドパネルモバイル表示プラグイン（無料）
@@ -4771,7 +4771,7 @@ kintoneのAPI実行数にはカウントされません)です。
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/input_format_rule/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/input_format_rule/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/input_format_rule/input_format_rule.zip
 カテゴリ: 入力制御 / タグ: 文字種チェック、入力規則、バリデーション / v2 / 公開 2026-09-18
 
 ## 入力規則プラグイン（無料）
@@ -4869,7 +4869,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/record_review/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/record_review/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/record_review/record_review.zip
 カテゴリ: 入力制御 / タグ: 修正指摘、レビュー、差し戻し / v4 / 公開 2026-10-01
 
 ## レコード指摘改善プラグイン（無料）
@@ -4982,7 +4982,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/genogram/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/genogram/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/genogram/genogram.zip
 カテゴリ: レイアウト・表示 / タグ: ジェノグラム、家族関係図、相談支援 / v1 / 公開 2026-10-20
 
 ## ジェノグラム作成プラグイン（無料）
@@ -5102,7 +5102,7 @@ kintoneセキュアコーディングガイドラインに沿って実装時に�
 ---
 
 URL: https://govapps-plugin.pons-llc.com/plugins/app_settings_request/
-ダウンロード: https://govapps-plugin.pons-llc.com/plugins/app_settings_request/plugin.zip
+ダウンロード: https://govapps-plugin.pons-llc.com/plugins/app_settings_request/app_settings_request.zip
 カテゴリ: プラグイン管理 / タグ: 設定変更依頼、承認フロー、ガバナンス / v1 / 公開 2026-10-21
 
 ## アプリ設定変更依頼プラグイン（無料）

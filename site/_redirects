@@ -16,3 +16,7 @@
 /solutions/confirmation-dialog/      /solutions/input-control/      301
 /solutions/record-delete-backup/     /solutions/data-protection/    301
 /solutions/field-encryption/         /solutions/data-protection/    301
+
+# 配布ファイル名の変更(2026-12-03): plugin.zip → <プラグインID>.zip(ダウンロード後に何のプラグインか
+# 分かるようにするため)。外部に貼られた旧URLを新しいファイルへ転送する。
+/plugins/:name/plugin.zip            /plugins/:name/:name.zip       301
