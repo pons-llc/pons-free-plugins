@@ -1,0 +1,33 @@
+.settings-heading {
+  padding: 1em 0;
+}
+
+.sealg-settings {
+  max-width: 900px;
+}
+
+.sealg-settings .sealg-label {
+  flex-basis: 190px;
+}
+
+#js-seal-field,
+#js-text-field,
+#js-inner-field {
+  width: 340px;
+}
+
+.sealg-heading {
+  margin: 24px 0 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #e3e7e8;
+  font-size: 16px;
+}
+
+.sealg-caution {
+  color: #8a4b00;
+}
+
+.sealg-errors {
+  color: #c0392b;
+  white-space: pre-wrap;
+}

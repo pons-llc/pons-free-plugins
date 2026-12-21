@@ -1,0 +1,165 @@
+/* 作成ダイアログ・設定画面・レコードのヘッダーで共通 */
+.sealg-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+/* kintoneのダイアログ本文には余白がない */
+[role='dialog'] .sealg-form {
+  box-sizing: border-box;
+  width: 720px;
+  max-width: 100%;
+  padding: 16px 24px;
+}
+
+.sealg-bulk {
+  padding-top: 16px;
+}
+
+.sealg-bulk-lead,
+.sealg-choice {
+  display: block;
+  max-width: 672px;
+  margin: 0 24px 8px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.sealg-result {
+  max-width: 640px;
+  max-height: 50vh;
+  margin: 0;
+  padding: 16px 24px;
+  overflow-y: auto;
+  font-size: 14px;
+  line-height: 1.8;
+  white-space: pre-wrap;
+}
+
+.sealg-control > .sealg-input {
+  margin-right: 8px;
+}
+
+.sealg-control > .sealg-button {
+  margin: 0;
+}
+
+.sealg-note + .sealg-button {
+  margin-top: 6px;
+}
+
+.sealg-fields {
+  flex: 1 1 340px;
+}
+
+.sealg-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.sealg-label {
+  flex: 0 0 100px;
+  padding-top: 6px;
+  font-size: 14px;
+}
+
+.sealg-control {
+  flex: 1;
+  min-width: 0;
+  padding-top: 4px;
+}
+
+.sealg-input {
+  box-sizing: border-box;
+  width: 200px;
+  max-width: 100%;
+  height: 34px;
+  padding: 0 8px;
+  border: 1px solid #c5cbce;
+  border-radius: 4px;
+  background: #fff;
+  color: #333;
+  font-size: 14px;
+}
+
+.sealg-color {
+  width: 56px;
+  height: 32px;
+  padding: 2px;
+}
+
+.sealg-tilt-value {
+  margin-left: 8px;
+  font-size: 14px;
+}
+
+.sealg-note {
+  margin: 4px 0 0;
+  color: #666;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.sealg-preview {
+  flex: 0 0 240px;
+  text-align: center;
+}
+
+.sealg-preview-image {
+  display: block;
+  box-sizing: border-box;
+  width: 240px;
+  height: 240px;
+  padding: 16px;
+  border: 1px solid #e3e7e8;
+  background: #fff;
+}
+
+.sealg-message {
+  margin: 8px 0;
+  color: #666;
+  font-size: 13px;
+  line-height: 1.6;
+  text-align: left;
+  white-space: pre-wrap;
+}
+
+.sealg-message-error {
+  color: #c0392b;
+}
+
+.sealg-button {
+  height: 34px;
+  margin: 0 8px 4px 0;
+  padding: 0 14px;
+  border: 1px solid #c5cbce;
+  border-radius: 4px;
+  background: #fff;
+  color: #1f5f9e;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.sealg-button:hover {
+  background: #f2f6f9;
+}
+
+.sealg-header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+  padding: 8px 16px;
+}
+
+.sealg-image {
+  display: block;
+}
+
+/* displayを指定したクラスにhidden属性が負けないようにする(このプラグインの要素に限定) */
+.sealg-form [hidden] {
+  display: none !important;
+}

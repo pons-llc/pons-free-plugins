@@ -5,7 +5,14 @@
     <link>https://govapps-plugin.pons-llc.com/</link>
     <description>安全性を確認できる無料kintoneプラグイン集の新着プラグイン・記事・解決策ページ情報</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 03:03:54 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>印鑑生成プラグイン</title>
+      <link>https://govapps-plugin.pons-llc.com/plugins/seal_generator/</link>
+      <guid isPermaLink="true">https://govapps-plugin.pons-llc.com/plugins/seal_generator/</guid>
+      <description>認印・角印・丸印の印影をkintoneの画面上で作れるプラグイン。氏名や会社名のフィールドから文字を自動で配置し、レコードの上部に表示します。書体・朱肉の色・かすれ・傾きを調整でき、PNG/SVGでの書き出しと、一覧からの一括作成にも対応しています。</description>
+      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>kintoneのサブテーブルを金額順に並び替える方法（無料）</title>
       <link>https://govapps-plugin.pons-llc.com/articles/subtable-sort/</link>

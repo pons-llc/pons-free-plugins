@@ -848,5 +848,20 @@
       "外部配布"
     ],
     "external": true
+  },
+  {
+    "id": "seal_generator",
+    "name": "印鑑生成プラグイン",
+    "description": "認印・角印・丸印の印影をkintoneの画面上で作れるプラグイン。氏名や会社名のフィールドから文字を自動で配置し、レコードの上部に表示します。書体・朱肉の色・かすれ・傾きを調整でき、PNG/SVGでの書き出しと、一覧からの一括作成にも対応しています。",
+    "version": "1",
+    "publishedAt": "2026-12-21",
+    "zip": "plugins/seal_generator/seal_generator.zip",
+    "page": "plugins/seal_generator/index.html",
+    "category": "帳票・出力",
+    "tags": [
+      "印鑑作成",
+      "電子印鑑",
+      "一括作成"
+    ]
   }
 ]

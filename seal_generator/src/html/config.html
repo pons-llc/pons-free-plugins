@@ -1,0 +1,93 @@
+<section class="settings sealg-settings">
+  <h2 class="settings-heading">印鑑生成プラグイン 設定</h2>
+  <p class="kintoneplugin-desc">
+    レコードの追加・編集画面に「印鑑を作成」ボタンを表示します。認印・角印・丸印の印影を作り、
+    SVG画像のデータとして文字列フィールドに保存して、レコードの上部に表示します。
+  </p>
+  <p class="kintoneplugin-desc sealg-caution">
+    ご注意: 印影は見た目の画像です。押した人の本人確認や、電子署名としての効力はありません。
+    承認の記録には、プロセス管理やレコードの変更履歴を併用してください。
+  </p>
+
+  <form class="js-submit-settings">
+    <div id="js-errors" class="sealg-errors" role="alert"></div>
+
+    <h3 class="sealg-heading">保存先と表示</h3>
+    <div class="sealg-row">
+      <label class="sealg-label" for="js-seal-field">印影を保存するフィールド</label>
+      <div class="sealg-control">
+        <select class="sealg-input" id="js-seal-field"></select>
+        <p class="sealg-note">
+          文字列(複数行)をおすすめします。文字列(1行)も使えますが、最大文字数や値の重複禁止を設定したフィールドは使えません。
+        </p>
+      </div>
+    </div>
+    <div class="sealg-row">
+      <label class="sealg-label" for="js-hide-seal-field">保存先を隠す</label>
+      <div class="sealg-control">
+        <input type="checkbox" id="js-hide-seal-field">
+        <p class="sealg-note">レコード画面で、印影のデータ(長い文字列)が入ったフィールドを非表示にします。</p>
+      </div>
+    </div>
+    <div class="sealg-row">
+      <label class="sealg-label" for="js-display-size">表示サイズ</label>
+      <div class="sealg-control">
+        <select class="sealg-input" id="js-display-size"></select>
+      </div>
+    </div>
+
+    <h3 class="sealg-heading">文字とフィールドの対応</h3>
+    <p class="kintoneplugin-desc">
+      文字列(1行)・ドロップダウン・ラジオボタン・ユーザー選択・組織選択・作成者・更新者を対応させられます。
+      ユーザーや組織は表示名を使い、複数選ばれているときは先頭の1つを使います。
+    </p>
+    <div class="sealg-row">
+      <label class="sealg-label" for="js-text-field">印影の文字</label>
+      <div class="sealg-control">
+        <select class="sealg-input" id="js-text-field"></select>
+        <p class="sealg-note">氏名や会社名のフィールドを選びます。認印では、空白より前(名字)だけを使います。</p>
+      </div>
+    </div>
+    <div class="sealg-row">
+      <label class="sealg-label" for="js-inner-field">中央の文字(丸印)</label>
+      <div class="sealg-control">
+        <select class="sealg-input" id="js-inner-field"></select>
+        <p class="sealg-note">役職名のフィールドなどを選びます。</p>
+      </div>
+    </div>
+
+    <h3 class="sealg-heading">見た目のフィールド</h3>
+    <div class="sealg-row">
+      <label class="sealg-label" for="js-use-style-fields">見た目をフィールドで管理</label>
+      <div class="sealg-control">
+        <input type="checkbox" id="js-use-style-fields">
+        <p class="sealg-note">
+          保存すると、種類・書体・文字の太さ・朱肉の色・傾き・かすれの6つのフィールドを、フォームの末尾に自動で追加します(すでにあれば追加しません)。
+          レコードごとに見た目を決められ、値を変えると印影も変わります。空のときは、下の「印影の初期値」を使います。
+          追加したフィールドは自由に移動できますが、フィールドコードは変えないでください。
+        </p>
+      </div>
+    </div>
+
+    <h3 class="sealg-heading">一括作成</h3>
+    <div class="sealg-row">
+      <label class="sealg-label" for="js-show-bulk-button">一覧にボタンを表示</label>
+      <div class="sealg-control">
+        <input type="checkbox" id="js-show-bulk-button">
+        <p class="sealg-note">
+          レコード一覧に「印鑑を一括作成」ボタンを表示し、絞り込み中のレコードの印影をまとめて作れるようにします。
+          一覧を見られる人全員に表示されますが、更新できるのは、その人が編集できるレコードだけです。
+        </p>
+      </div>
+    </div>
+
+    <h3 class="sealg-heading">印影の初期値</h3>
+    <p class="kintoneplugin-desc">作成ダイアログを開いたときの初期値です。レコードごとに変更できます。</p>
+    <div id="js-defaults"></div>
+
+    <p class="kintoneplugin-row">
+      <button type="button" class="js-cancel-button kintoneplugin-button-dialog-cancel">キャンセル</button>
+      <button id="js-save" class="kintoneplugin-button-dialog-ok">保存</button>
+    </p>
+  </form>
+</section>

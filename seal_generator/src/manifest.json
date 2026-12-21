@@ -1,0 +1,75 @@
+{
+  "$schema": "https://raw.githubusercontent.com/kintone/js-sdk/%40kintone/plugin-manifest-validator%4010.2.0/packages/plugin-manifest-validator/manifest-schema.json",
+  "manifest_version": 1,
+  "version": 1,
+  "type": "APP",
+  "desktop": {
+    "js": [
+      "js/lib/seal-params.js",
+      "js/lib/style-fields.js",
+      "js/lib/seal-text.js",
+      "js/lib/record-params.js",
+      "js/lib/bulk.js",
+      "js/lib/seal-layout.js",
+      "js/lib/seal-svg.js",
+      "js/lib/seal-data.js",
+      "js/lib/glyph-store.js",
+      "js/lib/config-store.js",
+      "js/data/glyphs-brush.js",
+      "js/data/glyphs-antique.js",
+      "js/seal-form.js",
+      "js/desktop.js",
+      "js/bulk-create.js"
+    ],
+    "css": [
+      "css/seal.css"
+    ]
+  },
+  "icon": "image/icon.png",
+  "config": {
+    "html": "html/config.html",
+    "js": [
+      "js/lib/seal-params.js",
+      "js/lib/style-fields.js",
+      "js/lib/seal-text.js",
+      "js/lib/record-params.js",
+      "js/lib/seal-layout.js",
+      "js/lib/seal-svg.js",
+      "js/lib/seal-data.js",
+      "js/lib/glyph-store.js",
+      "js/lib/config-store.js",
+      "js/lib/config-validation.js",
+      "js/data/glyphs-brush.js",
+      "js/data/glyphs-antique.js",
+      "js/seal-form.js",
+      "js/config.js"
+    ],
+    "css": [
+      "css/51-modern-default.css",
+      "css/seal.css",
+      "css/config.css"
+    ],
+    "required_params": [
+      "sealFieldCode"
+    ]
+  },
+  "name": {
+    "en": "Seal generator plugin",
+    "ja": "印鑑生成プラグイン"
+  },
+  "description": {
+    "en": "Create Japanese seal imprints (personal, company and representative seals) as SVG, save them in a text field and show them at the top of the record.",
+    "ja": "認印・角印・丸印の印影をSVGで作成し、文字列フィールドに保存してレコードの上部に表示するプラグイン。フィールドの値からの一括作成や、PNG・SVGでの書き出しにも対応します。"
+  },
+  "mobile": {
+    "js": [
+      "js/lib/seal-params.js",
+      "js/lib/seal-data.js",
+      "js/lib/config-store.js",
+      "js/mobile.js"
+    ],
+    "css": [
+      "css/seal.css"
+    ]
+  }
+}
