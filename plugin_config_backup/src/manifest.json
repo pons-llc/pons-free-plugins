@@ -1,0 +1,39 @@
+{
+  "$schema": "https://raw.githubusercontent.com/kintone/js-sdk/%40kintone/plugin-manifest-validator%4010.2.0/packages/plugin-manifest-validator/manifest-schema.json",
+  "manifest_version": 1,
+  "version": 1,
+  "type": "APP",
+  "desktop": {
+    "js": [
+      "js/lib/field-defs.js",
+      "js/lib/api-path.js",
+      "js/lib/backup-json.js",
+      "js/lib/reflect-plan.js",
+      "js/lib/deploy-poller.js",
+      "js/lib/config-store.js",
+      "js/desktop.js"
+    ],
+    "css": ["css/51-modern-default.css", "css/desktop.css"]
+  },
+  "icon": "image/icon.png",
+  "config": {
+    "html": "html/config.html",
+    "js": [
+      "js/lib/field-defs.js",
+      "js/lib/api-path.js",
+      "js/lib/deploy-poller.js",
+      "js/lib/config-store.js",
+      "js/config.js"
+    ],
+    "css": ["css/51-modern-default.css", "css/config.css"],
+    "required_params": []
+  },
+  "name": {
+    "en": "Plugin Config Backup",
+    "ja": "プラグイン設定情報バックアッププラグイン"
+  },
+  "description": {
+    "en": "Back up the plugin list, ON/OFF state and plugin settings of kintone apps as JSON records, and restore the settings later.",
+    "ja": "アプリに追加しているプラグインの一覧・ON/OFF・設定情報をJSONでレコードにバックアップし、あとから同じアプリへ設定を書き戻せるプラグイン"
+  }
+}

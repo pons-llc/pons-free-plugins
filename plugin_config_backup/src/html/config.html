@@ -1,0 +1,43 @@
+<section class="settings">
+  <h2 class="settings-heading">プラグイン設定情報バックアッププラグイン 設定</h2>
+  <p class="kintoneplugin-desc">
+    このアプリを「プラグイン設定のバックアップアプリ」として使います。1レコードが1つのアプリのバックアップになります。
+    レコード詳細画面の「現在の設定を保存」ボタンで、レコードに入力したアプリのプラグイン一覧・ON/OFF・設定情報を
+    JSONとして保存し、「反映」ボタンで保存した設定をそのアプリへ書き戻します。
+  </p>
+  <p class="pcbk-notice">
+    プラグイン設定情報の取得・変更には、kintoneの「検討中の新機能」(APIラボ)の
+    「アプリに追加されているプラグインの設定情報を取得または更新するREST API」を有効にする必要があります
+    (kintoneシステム管理 → アップデートオプション)。また、バックアップ・反映する対象アプリのアプリ管理権限が必要です。
+    バックアップしたプラグイン設定情報は、このアプリのレコードを閲覧できる人なら誰でも見られるため、
+    このアプリのアクセス権はアプリ管理者に限定してください。
+  </p>
+
+  <form class="js-submit-settings">
+    <div id="js-errors" class="pcbk-errors"></div>
+    <div id="js-progress" class="pcbk-progress"></div>
+
+    <section class="pcbk-section">
+      <div class="pcbk-section-heading">フィールドの作成</div>
+      <p class="kintoneplugin-desc">
+        必要なフィールド(アプリID/アプリ名/ゲストスペース/ゲストスペースID/プラグイン設定情報(JSON)/設定取得日時)と、
+        設定内容を表示するスペースをこのアプリに作成し、運用環境へ反映します。既にあるフィールドは変更しません。
+      </p>
+      <div id="js-field-status" class="pcbk-field-status"></div>
+      <button type="button" id="js-create-fields" class="kintoneplugin-button-normal">フィールドを作成</button>
+    </section>
+
+    <section class="pcbk-section">
+      <div class="pcbk-section-heading">表示</div>
+      <label>
+        <input type="checkbox" class="js-hide-json-field">
+        レコード詳細画面ではJSONフィールドを非表示にする(スペースに整形して表示するため)
+      </label>
+    </section>
+
+    <p class="kintoneplugin-row">
+      <button type="button" class="js-cancel-button kintoneplugin-button-dialog-cancel">キャンセル</button>
+      <button class="kintoneplugin-button-dialog-ok">保存</button>
+    </p>
+  </form>
+</section>
