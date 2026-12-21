@@ -7,6 +7,10 @@ secureCodingGuideline.md
 /.claude
 vimeo.md
 /pdf_compress
-
+/mext_syokuhinseibun
+/mf_journal
+/site/plugins/mext_syokuhinseibun
 /genogram/webapp/dist
 /articles/*/video/
+/*/demo/video/
+/graffersync
