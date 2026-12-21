@@ -1,0 +1,65 @@
+{
+  "$schema": "https://raw.githubusercontent.com/kintone/js-sdk/%40kintone/plugin-manifest-validator%4010.2.0/packages/plugin-manifest-validator/manifest-schema.json",
+  "manifest_version": 1,
+  "version": 1,
+  "type": "APP",
+  "desktop": {
+    "js": [
+      "js/lib/date-compare.js",
+      "js/lib/condition-engine.js",
+      "js/lib/rule-matcher.js",
+      "js/lib/button-action.js",
+      "js/lib/subtable-lock.js",
+      "js/lib/config-store.js",
+      "js/lib/config-validation.js",
+      "js/lib/subtable-dom.js",
+      "js/desktop.js"
+    ],
+    "css": [
+      "css/51-modern-default.css",
+      "css/desktop.css"
+    ]
+  },
+  "mobile": {
+    "js": [
+      "js/lib/date-compare.js",
+      "js/lib/condition-engine.js",
+      "js/lib/rule-matcher.js",
+      "js/lib/button-action.js",
+      "js/lib/subtable-lock.js",
+      "js/lib/config-store.js",
+      "js/lib/config-validation.js",
+      "js/lib/subtable-dom.js",
+      "js/mobile.js"
+    ],
+    "css": [
+      "css/mobile.css"
+    ]
+  },
+  "icon": "image/icon.png",
+  "config": {
+    "html": "html/config.html",
+    "js": [
+      "js/lib/date-compare.js",
+      "js/lib/condition-engine.js",
+      "js/lib/rule-matcher.js",
+      "js/lib/button-action.js",
+      "js/lib/config-store.js",
+      "js/lib/config-validation.js",
+      "js/config.js"
+    ],
+    "css": [
+      "css/51-modern-default.css",
+      "css/config.css"
+    ],
+    "required_params": []
+  },
+  "name": {
+    "en": "subtable_button_toggle plugin",
+    "ja": "サブテーブルボタン追加削除非表示プラグイン"
+  },
+  "description": {
+    "en": "subtable_button_toggle plugin",
+    "ja": "レコードの値の条件によって、サブテーブルの行の追加・削除ボタンの表示/非表示を自動的に切り替えるプラグイン"
+  }
+}
