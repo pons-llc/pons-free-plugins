@@ -1,0 +1,69 @@
+.settings-heading {
+  padding: 1em 0;
+}
+
+.kintoneplugin-input-text {
+  width: 20em;
+}
+
+.icl-notice {
+  background: #fff8e1;
+  border-left: 4px solid #f5a623;
+  padding: 0.6em 0.8em;
+}
+
+.icl-section {
+  border: 1px solid #e3e7e8;
+  border-radius: 4px;
+  margin-bottom: 1.5em;
+  padding: 1em;
+}
+
+.icl-section-heading {
+  font-weight: bold;
+  margin-bottom: 0.75em;
+}
+
+.icl-table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.icl-table th,
+.icl-table td {
+  border: 1px solid #e3e7e8;
+  padding: 0.5em 0.6em;
+  text-align: left;
+  vertical-align: top;
+}
+
+.icl-table th {
+  background: #f7f9f9;
+  width: 14em;
+}
+
+.icl-hint {
+  color: #888;
+  font-size: 12px;
+  margin-top: 0.3em;
+}
+
+.icl-categories {
+  margin: 0;
+  padding-left: 1.5em;
+}
+
+.icl-categories li {
+  margin-bottom: 0.3em;
+}
+
+.icl-errors {
+  color: #e74c3c;
+  margin-bottom: 1em;
+  white-space: pre-wrap;
+}
+
+.icl-key-status {
+  font-weight: bold;
+  margin-bottom: 0.5em;
+}

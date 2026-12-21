@@ -1,0 +1,58 @@
+<section class="settings">
+  <h2 class="settings-heading">問い合わせ自動分類プラグイン 設定</h2>
+  <p class="kintoneplugin-desc">
+    レコード追加画面で保存したとき、問い合わせ本文をGoogleのGemini Decision 1(<code>gemini-decision-1</code>)で判定し、
+    「人事」「労務」「財務」「契約」のいずれかを分類先フィールドに自動で入れます。
+    利用者が分類を自分で選んでいる場合や、どれにも当てはまらない・判定の確信度が低い場合は入れません。
+  </p>
+  <p class="kintoneplugin-desc icl-notice">
+    保存時に<strong>問い合わせ本文</strong>(先頭2,000文字まで)がGoogleへ送信されます。無料枠のAPIキーでは送信内容が
+    Googleのサービス改善に利用される場合があるため、業務利用では課金を有効にしたAPIキーをおすすめします。
+  </p>
+
+  <form class="js-submit-settings">
+    <div id="js-errors" class="icl-errors"></div>
+
+    <section class="icl-section">
+      <div class="icl-section-heading">Gemini APIキー</div>
+      <p class="kintoneplugin-desc">
+        <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">Google AI Studio</a>
+        で発行したAPIキーを入力してください。キーはkintoneプラグインの秘匿領域に保存され、再表示できません。
+        保存済みの場合、空欄のまま保存すると既存のキーを維持します。
+      </p>
+      <p id="js-key-status" class="icl-key-status"></p>
+      <p class="kintoneplugin-row">
+        <input type="password" id="js-api-key" class="kintoneplugin-input-text"
+          placeholder="APIキーを入力(未変更の場合は空欄のまま)" autocomplete="off">
+      </p>
+    </section>
+
+    <section class="icl-section">
+      <div class="icl-section-heading">フィールド</div>
+      <table class="icl-table">
+        <tbody>
+          <tr>
+            <th>問い合わせ本文フィールド</th>
+            <td><select id="js-inquiry-field" class="kintoneplugin-select"></select>
+              <div class="icl-hint">文字列(1行)・文字列(複数行)</div></td>
+          </tr>
+          <tr>
+            <th>分類先フィールド</th>
+            <td><select id="js-category-field" class="kintoneplugin-select"></select>
+              <div class="icl-hint">ドロップダウン・文字列(1行)。ドロップダウンの場合は、選択肢に下の4カテゴリをすべて用意してください</div></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="icl-section">
+      <div class="icl-section-heading">分類カテゴリ(固定)</div>
+      <ul id="js-categories" class="icl-categories"></ul>
+    </section>
+
+    <p class="kintoneplugin-row">
+      <button type="button" class="js-cancel-button kintoneplugin-button-dialog-cancel">キャンセル</button>
+      <button class="kintoneplugin-button-dialog-ok">保存</button>
+    </p>
+  </form>
+</section>

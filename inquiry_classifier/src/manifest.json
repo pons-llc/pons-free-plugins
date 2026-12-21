@@ -1,0 +1,49 @@
+{
+  "$schema": "https://raw.githubusercontent.com/kintone/js-sdk/%40kintone/plugin-manifest-validator%4010.2.0/packages/plugin-manifest-validator/manifest-schema.json",
+  "manifest_version": 1,
+  "version": 1,
+  "type": "APP",
+  "desktop": {
+    "js": [
+      "js/lib/classify.js",
+      "js/lib/config-store.js",
+      "js/desktop.js"
+    ]
+  },
+  "mobile": {
+    "js": [
+      "js/lib/classify.js",
+      "js/lib/config-store.js",
+      "js/desktop.js"
+    ]
+  },
+  "icon": "image/icon.png",
+  "homepage_url": {
+    "ja": "https://govapps-plugin.pons-llc.com/plugins/inquiry_classifier/",
+    "en": "https://govapps-plugin.pons-llc.com/plugins/inquiry_classifier/"
+  },
+  "config": {
+    "html": "html/config.html",
+    "js": [
+      "js/lib/classify.js",
+      "js/lib/config-store.js",
+      "js/config.js"
+    ],
+    "css": [
+      "css/51-modern-default.css",
+      "css/config.css"
+    ],
+    "required_params": [
+      "inquiryField",
+      "categoryField"
+    ]
+  },
+  "name": {
+    "en": "Inquiry classifier plugin",
+    "ja": "問い合わせ自動分類プラグイン"
+  },
+  "description": {
+    "en": "Classifies a new inquiry into HR, labor, finance or contract with Gemini Decision 1 when the record is saved.",
+    "ja": "レコード追加の保存時に、問い合わせ内容をGemini Decision 1で人事・労務・財務・契約に自動分類するプラグイン"
+  }
+}
