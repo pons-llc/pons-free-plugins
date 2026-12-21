@@ -70,7 +70,9 @@
     if (!headerEl) {
       return;
     }
-    headerEl.innerHTML = '';
+    // この領域は他のプラグインと共用のため、丸ごと空にせず、前回自分が描いた分だけを取り除く
+    // (イベントは一覧の切り替えなどで繰り返し発火する)。
+    headerEl.querySelectorAll('.hrv-container').forEach((el) => el.remove());
 
     let currentRecords = initialRecords;
     let pendingChanges = {};
