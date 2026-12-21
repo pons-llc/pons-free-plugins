@@ -1,0 +1,50 @@
+{
+  "$schema": "https://raw.githubusercontent.com/kintone/js-sdk/%40kintone/plugin-manifest-validator%4010.2.0/packages/plugin-manifest-validator/manifest-schema.json",
+  "manifest_version": 1,
+  "version": 1,
+  "type": "APP",
+  "desktop": {
+    "js": [
+      "js/lib/app-list.js",
+      "js/lib/decision-request.js",
+      "js/lib/decision-result.js",
+      "js/lib/write-back.js",
+      "js/lib/config-store.js",
+      "js/desktop.js"
+    ],
+    "css": [
+      "css/desktop.css"
+    ]
+  },
+  "icon": "image/icon.png",
+  "homepage_url": {
+    "ja": "https://govapps-plugin.pons-llc.com/plugins/inquiry_app_router/",
+    "en": "https://govapps-plugin.pons-llc.com/plugins/inquiry_app_router/"
+  },
+  "config": {
+    "html": "html/config.html",
+    "js": [
+      "js/lib/app-list.js",
+      "js/lib/decision-request.js",
+      "js/lib/decision-result.js",
+      "js/lib/write-back.js",
+      "js/lib/config-store.js",
+      "js/config.js"
+    ],
+    "css": [
+      "css/51-modern-default.css",
+      "css/config.css"
+    ],
+    "required_params": [
+      "inquiryField"
+    ]
+  },
+  "name": {
+    "en": "Inquiry app router plugin",
+    "ja": "全社問い合わせ アプリ案内プラグイン"
+  },
+  "description": {
+    "en": "Ranks the kintone apps most relevant to an inquiry using Gemini Decision 1, and writes the selected app ID back to the record.",
+    "ja": "問い合わせ内容に関連性の高いkintoneアプリをGemini Decision 1で判定して順に表示し、選択したアプリIDをレコードに書き戻すプラグイン"
+  }
+}

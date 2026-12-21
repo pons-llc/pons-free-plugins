@@ -1,0 +1,123 @@
+/* el.hiddenはクラス側でdisplayを指定すると効かなくなるため、明示的に優先させる */
+.iar-root [hidden],
+.iar-dialog [hidden] {
+  display: none !important;
+}
+
+.iar-root {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+}
+
+.iar-button,
+.iar-select-button {
+  background: #3498db;
+  border: 1px solid #2c86c4;
+  border-radius: 4px;
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 8px 16px;
+  white-space: nowrap;
+}
+
+.iar-select-button {
+  font-size: 13px;
+  padding: 5px 10px;
+}
+
+.iar-button:hover,
+.iar-select-button:hover {
+  background: #2c86c4;
+}
+
+.iar-button:disabled,
+.iar-select-button:disabled {
+  background: #aab7c0;
+  border-color: #aab7c0;
+  cursor: default;
+}
+
+.iar-selected {
+  color: #333;
+  font-size: 14px;
+}
+
+.iar-dialog {
+  min-width: 560px;
+  max-width: 880px;
+}
+
+.iar-dialog-inquiry {
+  color: #555;
+  margin: 0 0 12px;
+  word-break: break-all;
+}
+
+.iar-dialog-status {
+  background: #eef6fc;
+  border-radius: 4px;
+  margin: 0 0 12px;
+  padding: 6px 10px;
+}
+
+.iar-dialog-status-error,
+.iar-dialog-error {
+  background: #fdecea;
+  color: #c0392b;
+}
+
+.iar-dialog-error {
+  border-radius: 4px;
+  margin: 0;
+  max-width: 640px;
+  padding: 8px 12px;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+.iar-result-table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.iar-result-table th,
+.iar-result-table td {
+  border-bottom: 1px solid #e3e7e8;
+  padding: 8px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.iar-result-table th {
+  background: #f7f9f9;
+  font-weight: bold;
+}
+
+.iar-rank,
+.iar-score {
+  text-align: center;
+  white-space: nowrap;
+}
+
+.iar-name {
+  font-weight: bold;
+}
+
+.iar-desc {
+  color: #666;
+  font-size: 12px;
+}
+
+.iar-dialog-note,
+.iar-dialog-empty {
+  color: #666;
+  font-size: 12px;
+  margin: 12px 0 0;
+}
+
+.iar-dialog-empty {
+  font-size: 14px;
+}

@@ -1,0 +1,133 @@
+<section class="settings">
+  <h2 class="settings-heading">全社問い合わせ アプリ案内プラグイン 設定</h2>
+  <p class="kintoneplugin-desc">
+    問い合わせ本文を入力してボタンを押すと、kintone上のアプリ(押した人が閲覧できるもの)の中から、
+    関連性の高いアプリを順に表示します。関連度の判定にはGoogleのGemini Decision 1
+    (<code>gemini-decision-1</code>)を使います。
+  </p>
+  <p class="kintoneplugin-desc iar-notice">
+    ボタンを押すと、<strong>問い合わせ本文</strong>と、押した人が閲覧できる<strong>アプリの名前・説明</strong>が
+    Googleへ送信されます(他アプリのレコードの中身は送信しません)。無料枠のAPIキーでは送信内容が
+    Googleのサービス改善に利用される場合があるため、業務利用では課金を有効にしたAPIキーをおすすめします。
+  </p>
+
+  <form class="js-submit-settings">
+    <div id="js-errors" class="iar-errors"></div>
+
+    <section class="iar-section">
+      <div class="iar-section-heading">Gemini APIキー</div>
+      <p class="kintoneplugin-desc">
+        <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">Google AI Studio</a>
+        で発行したAPIキーを入力してください。キーはkintoneプラグインの秘匿領域に保存され、
+        アプリ利用者やこの設定画面からも再表示できません。保存済みの場合、空欄のまま保存すると既存のキーを維持します。
+      </p>
+      <p id="js-key-status" class="iar-key-status"></p>
+      <p class="kintoneplugin-row">
+        <input type="password" id="js-api-key" class="kintoneplugin-input-text"
+          placeholder="APIキーを入力(未変更の場合は空欄のまま)" autocomplete="off">
+      </p>
+    </section>
+
+    <section class="iar-section">
+      <div class="iar-section-heading">ボタン</div>
+      <table class="iar-table">
+        <tbody>
+          <tr>
+            <th>問い合わせ本文フィールド(必須)</th>
+            <td><select id="js-inquiry-field" class="kintoneplugin-select"></select>
+              <div class="iar-hint">文字列(1行)・文字列(複数行)</div></td>
+          </tr>
+          <tr>
+            <th>ボタンの設置スペース</th>
+            <td><select id="js-button-space" class="kintoneplugin-select"></select>
+              <div class="iar-hint">未選択の場合はレコード画面上部(メニューの上)に表示します</div></td>
+          </tr>
+          <tr>
+            <th>ボタンの文言</th>
+            <td><input type="text" id="js-button-label" class="kintoneplugin-input-text" maxlength="30"></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="iar-section">
+      <div class="iar-section-heading">選択したアプリの書き戻し先</div>
+      <p class="kintoneplugin-desc">
+        結果の一覧で「このアプリを選択」を押すと、ここで指定したフィールドに書き戻します。詳細画面ではレコードを更新し、
+        追加・編集画面では入力欄に反映します(保存は通常どおり行ってください)。
+        アプリIDの書き戻し先が未選択の場合、「選択」ボタンは表示せず結果の表示のみ行います。
+      </p>
+      <table class="iar-table">
+        <tbody>
+          <tr>
+            <th>アプリID</th>
+            <td><select id="js-result-id-field" class="kintoneplugin-select"></select>
+              <div class="iar-hint">数値・文字列(1行)</div></td>
+          </tr>
+          <tr>
+            <th>アプリ名</th>
+            <td><select id="js-result-name-field" class="kintoneplugin-select"></select>
+              <div class="iar-hint">文字列(1行)</div></td>
+          </tr>
+          <tr>
+            <th>アプリのURL</th>
+            <td><select id="js-result-link-field" class="kintoneplugin-select"></select>
+              <div class="iar-hint">リンク・文字列(1行)</div></td>
+          </tr>
+          <tr>
+            <th>提示された候補一覧</th>
+            <td><select id="js-result-list-field" class="kintoneplugin-select"></select>
+              <div class="iar-hint">文字列(複数行)。「1. アプリ名(97%)」の形式で記録します</div></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="iar-section">
+      <div class="iar-section-heading">判定の詳細設定</div>
+      <table class="iar-table">
+        <tbody>
+          <tr>
+            <th>表示件数</th>
+            <td><input type="number" id="js-top-n" class="kintoneplugin-input-text iar-number" min="1" max="20" step="1"> 件(1〜20)</td>
+          </tr>
+          <tr>
+            <th>表示する最低関連度</th>
+            <td><input type="number" id="js-threshold" class="kintoneplugin-input-text iar-number" min="1" max="99" step="1"> %(1〜99)</td>
+          </tr>
+          <tr>
+            <th>対象スペースID</th>
+            <td><input type="text" id="js-space-ids" class="kintoneplugin-input-text" placeholder="例: 3, 12">
+              <div class="iar-hint">カンマ区切り。空欄の場合はすべてのアプリが対象です</div></td>
+          </tr>
+          <tr>
+            <th>除外するアプリID</th>
+            <td><input type="text" id="js-exclude-app-ids" class="kintoneplugin-input-text" placeholder="例: 15, 42">
+              <div class="iar-hint">カンマ区切り。このアプリ自身は常に除外します</div></td>
+          </tr>
+          <tr>
+            <th>アプリ説明の最大文字数</th>
+            <td><input type="number" id="js-desc-max-length" class="kintoneplugin-input-text iar-number" min="20" max="2000" step="1"> 文字</td>
+          </tr>
+          <tr>
+            <th>アプリ一覧のキャッシュ時間</th>
+            <td><input type="number" id="js-cache-minutes" class="kintoneplugin-input-text iar-number" min="0" max="1440" step="1"> 分(0で無効)</td>
+          </tr>
+          <tr>
+            <th>1分あたりのトークン上限</th>
+            <td><input type="number" id="js-token-budget" class="kintoneplugin-input-text iar-number-wide" min="1000" max="100000000" step="1000"> トークン
+              <div class="iar-hint">
+                送信前の見積もりがこの値を超える場合は送信しません。無料枠は50,000(既定45,000)、
+                課金を有効にしたAPIキー(Tier 1)は3,000,000です。アプリ数×説明の文字数が多いほど増えます。
+              </div></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <p class="kintoneplugin-row">
+      <button type="button" class="js-cancel-button kintoneplugin-button-dialog-cancel">キャンセル</button>
+      <button class="kintoneplugin-button-dialog-ok">保存</button>
+    </p>
+  </form>
+</section>
