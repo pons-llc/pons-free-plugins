@@ -49,7 +49,8 @@
     if (!headerEl) {
       return;
     }
-    headerEl.innerHTML = '';
+    // この領域は他のプラグインと共用のため、丸ごと空にせず、前回自分が描いた分だけを取り除く。
+    headerEl.querySelectorAll('.sta-container').forEach((el) => el.remove());
 
     const containerEl = document.createElement('div');
     containerEl.className = 'sta-container';

@@ -56,7 +56,10 @@
       if (manualRules.length > 0) {
         const headerEl = kintone.app.record.getHeaderMenuSpaceElement();
         if (headerEl) {
-          headerEl.innerHTML = '';
+          // この領域は他のプラグインと共用のため、丸ごと空にせず、前回自分が描いた分だけを取り除く。
+          headerEl
+            .querySelectorAll('.sts-sort-button')
+            .forEach((el) => el.remove());
           manualRules.forEach((rule) => {
             const buttonEl = document.createElement('button');
             buttonEl.type = 'button';
